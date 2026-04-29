@@ -38,12 +38,14 @@ src/
 │   │   ├── Checkbox.tsx
 │   │   ├── Input.tsx
 │   │   ├── Label.tsx
+│   │   ├── MonthYearPicker.tsx   # Month/year date selector
 │   │   ├── Select.tsx
 │   │   ├── TagInput.tsx          # Tag/chip input for skills
 │   │   └── Textarea.tsx
 │   ├── editor/                   # Editor form sections
 │   │   ├── EditorShell.tsx       # Split-pane layout with accordion
 │   │   ├── AIModal.tsx           # Groq API key modal
+│   │   ├── ATSOptimizer.tsx      # ATS keyword analyzer
 │   │   ├── PersonalInfoForm.tsx
 │   │   ├── SummaryForm.tsx
 │   │   ├── ExperienceForm.tsx
@@ -84,7 +86,7 @@ src/
 4. Export functions read current store state and generate files
 
 ### Editor Layout
-- Left sidebar: sticky header (logo + template badge + AI/Reset buttons), pinned cards (TemplateSelector, StyleCustomizer, ExportActions), then accordion sections
+- Left sidebar: sticky header (logo + template badge + ATS/AI/Reset buttons), pinned cards (TemplateSelector, StyleCustomizer, ExportActions), then accordion sections
 - Accordion: Personal Info open by default, rest collapsed. Shows item count badges on array sections.
 - Right pane: zoom toolbar + scaled A4 preview with paper shadow
 
@@ -96,7 +98,7 @@ src/
 5. Add it to the templates array in TemplateSelector.tsx (with a mini SVG thumbnail)
 
 ### Export Strategy
-- PDF: DOM node -> html-to-image to PNG (3x pixel ratio) -> jsPDF embeds as A4 image
+- PDF: DOM node (native 794px A4 width) -> html-to-image to PNG (user-selectable pixel ratio 2x/3x/4x) -> jsPDF embeds as 210x297mm
 - DOCX: Programmatic via docx library
 - JSON/YAML: Serialize state object -> download as blob
 
@@ -105,7 +107,8 @@ src/
 - API key stored in React state only — never in localStorage, sessionStorage, or committed
 - Default model: Mixtral 8x7B (smarter, 32K context), fallback: Llama 3 8B (faster)
 - User can remove the key at any time via the modal
-- AI features: enhance bullet points, generate summary, suggest skills, parse resume text
+- AI features: enhance bullet points, generate summary, suggest skills, parse resume text, ATS keyword optimization
+- ATS Optimizer (target icon): analyzes resume for keyword gaps, provides 0-100 compatibility score, suggestions, and formatting tips. Supports optional job description comparison.
 
 ### Static Export Config
 next.config.mjs uses output: 'export' with images.unoptimized: true
