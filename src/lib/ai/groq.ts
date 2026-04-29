@@ -211,4 +211,174 @@ Evaluate: keyword relevance, power verbs, quantifiable achievements, section com
   throw new Error("AI response did not contain structured data. Try again.");
 }
 
+export async function generateCoverLetter(
+  { apiKey, model }: AIApi,
+  data: {
+    fullName: string;
+    email: string;
+    summary: string;
+    experience: Array<{ title: string; company: string; description: string }>;
+    skills: string[];
+  },
+  jobDescription: string,
+  tone?: "formal" | "enthusiastic" | "concise"
+): Promise<string> {
+  const prompt = `Write a cover letter for the following resume applying to the job described.
+
+Candidate: ${data.fullName}
+Email: ${data.email}
+
+Resume Summary: ${data.summary}
+
+Relevant Experience:
+${data.experience.map((e) => `  - ${e.title} at ${e.company}: ${e.description}`).join("\n")}
+
+Key Skills: ${data.skills.join(", ")}
+
+Job Description:
+${jobDescription}
+
+Tone: ${tone || "formal"}
+
+Write a compelling cover letter. Include:
+- An opening paragraph that grabs attention
+- Specific examples from their experience that match the job requirements
+- A closing paragraph with a call to action
+
+Do not use placeholder text like [Company Name] or [Hiring Manager] — make it feel personalized based on the job description provided. Format it as plain text with proper paragraphs. Return ONLY the cover letter text.`;
+
+  return callGroq({
+    apiKey,
+    model,
+    systemPrompt: "You are a professional cover letter writer. Write compelling, tailored cover letters that highlight the candidate's most relevant experience for the specific role.",
+    userPrompt: prompt,
+  });
+}
+
+export async function matchJobDescription(
+  { apiKey, model }: AIApi,
+  data: {
+    fullName: string;
+    summary: string;
+    experience: Array<{ title: string; company: string; description: string }>;
+    skills: string[];
+  },
+  jobDescription: string
+): Promise<{
+  matchScore: number;
+  matchedExperience: Array<{ index: number; relevance: string; strength: string }>;
+  missingFromResume: string[];
+  suggestions: string[];
+  transferableSkills: string[];
+}> {
+  const prompt = `Compare this resume against the job description and provide a detailed matching analysis.
+
+Resume:
+- Name: ${data.fullName}
+- Summary: ${data.summary}
+- Experience: ${data.experience.map((e, i) => `${i + 1}. ${e.title} at ${e.company}: ${e.description}`).join("\n")}
+- Skills: ${data.skills.join(", ")}
+
+Job Description:
+${jobDescription}
+
+Return ONLY valid JSON with this structure:
+{
+  "matchScore": <number 0-100 representing how well the resume fits the job>,
+  "matchedExperience": [
+    { "index": <0-based index of experience entry>, "relevance": "why this role is relevant to the job", "strength": "how strong of a match (Strong/Moderate/Weak)" }
+  ],
+  "missingFromResume": ["skill or requirement mentioned in job description but not evident in resume"],
+  "suggestions": ["specific suggestion to better align resume with job (e.g., reword X bullet to emphasize Y skill)"],
+  "transferableSkills": ["skill from resume that could apply to the job even if not explicitly mentioned"]
+}`;
+
+  const result = await callGroq({
+    apiKey,
+    model,
+    systemPrompt: "You are a career counselor and job application expert. Analyze how well a resume fits a specific job description and provide actionable suggestions for improvement.",
+    userPrompt: prompt,
+  });
+
+  const jsonMatch = result.match(/\{[\s\S]*\}/);
+  if (jsonMatch) {
+    try {
+      return JSON.parse(jsonMatch[0]);
+    } catch {
+      throw new Error("AI response was not valid JSON. Try a different model.");
+    }
+  }
+  throw new Error("AI response did not contain structured data. Try again.");
+}
+
+export async function checkResumeHealth(
+  { apiKey, model }: AIApi,
+  data: {
+    fullName: string;
+    summary: string;
+    experience: Array<{ title: string; company: string; description: string }>;
+    education: Array<{ degree: string; field: string; institution: string }>;
+    skills: string[];
+    projects: Array<{ name: string; description: string }>;
+    certifications: Array<{ name: string; issuer: string }>;
+  }
+): Promise<{
+  score: number;
+  sectionCompleteness: Array<{ section: string; status: "missing" | "basic" | "strong"; advice: string }>;
+  actionVerbAnalysis: Array<{ bullet: string; hasWeakVerb: boolean; suggestion: string }>;
+  quantificationAnalysis: Array<{ bullet: string; hasQuantification: boolean; suggestion: string }>;
+  overallAdvice: string[];
+}> {
+  const prompt = `Analyze this resume for overall health and quality without a specific job description.
+
+Resume:
+- Name: ${data.fullName}
+- Summary: ${data.summary || "(empty)"}
+- Experience: ${data.experience.length > 0 ? data.experience.map((e) => `${e.title} at ${e.company}: ${e.description}`).join("\n") : "(none)"}
+- Education: ${data.education.length > 0 ? data.education.map((e) => `${e.degree} in ${e.field} from ${e.institution}`).join("\n") : "(none)"}
+- Skills: ${data.skills.length > 0 ? data.skills.join(", ") : "(none)"}
+- Projects: ${data.projects.length > 0 ? data.projects.map((p) => `${p.name}: ${p.description}`).join("\n") : "(none)"}
+- Certifications: ${data.certifications.length > 0 ? data.certifications.map((c) => `${c.name} (${c.issuer})`).join("\n") : "(none)"}
+
+Return ONLY valid JSON with this structure:
+{
+  "score": <number 0-100 overall resume quality>,
+  "sectionCompleteness": [
+    { "section": "Profile/Contact", "status": "missing|basic|strong", "advice": "what to add or improve" },
+    { "section": "Summary", "status": "missing|basic|strong", "advice": "..." },
+    { "section": "Experience", "status": "missing|basic|strong", "advice": "..." },
+    { "section": "Education", "status": "missing|basic|strong", "advice": "..." },
+    { "section": "Skills", "status": "missing|basic|strong", "advice": "..." },
+    { "section": "Projects", "status": "missing|basic|strong", "advice": "..." },
+    { "section": "Certifications", "status": "missing|basic|strong", "advice": "..." }
+  ],
+  "actionVerbAnalysis": [
+    { "bullet": "first 100 chars of bullet...", "hasWeakVerb": true|false, "suggestion": "rewrite with stronger verb" }
+  ],
+  "quantificationAnalysis": [
+    { "bullet": "first 100 chars of bullet...", "hasQuantification": true|false, "suggestion": "add a number or metric if possible" }
+  ],
+  "overallAdvice": ["top 3-5 prioritized improvements", "..."]
+}
+
+Be critical but constructive. Focus on: section completeness, action verbs (no "Responsible for", "Worked on", "Helped with"), quantification of achievements, length appropriateness, and general resume best practices.`;
+
+  const result = await callGroq({
+    apiKey,
+    model,
+    systemPrompt: "You are an expert resume reviewer providing constructive feedback. You return only valid JSON with detailed analysis.",
+    userPrompt: prompt,
+  });
+
+  const jsonMatch = result.match(/\{[\s\S]*\}/);
+  if (jsonMatch) {
+    try {
+      return JSON.parse(jsonMatch[0]);
+    } catch {
+      throw new Error("AI response was not valid JSON. Try a different model.");
+    }
+  }
+  throw new Error("AI response did not contain structured data. Try again.");
+}
+
 export { MODELS };
