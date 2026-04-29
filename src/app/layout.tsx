@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Merriweather, JetBrains_Mono } from "next/font/google";
+import { ThemeProvider } from "@/lib/theme/ThemeProvider";
 import "./globals.css";
 
 const inter = Inter({
@@ -35,9 +36,25 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${inter.variable} ${merriweather.variable} ${jetbrainsMono.variable}`}
+      suppressHydrationWarning
     >
-      <body className="min-h-screen bg-background text-foreground antialiased">
-        {children}
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function() {
+                try {
+                  var theme = localStorage.getItem('resumeforge-theme');
+                  if (theme !== 'light' && theme !== 'dark') theme = 'dark';
+                  document.documentElement.setAttribute('data-theme', theme);
+                } catch(e) {}
+              })();
+            `,
+          }}
+        />
+      </head>
+      <body className="min-h-screen bg-[--background] text-[--foreground] antialiased">
+        <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>
   );

@@ -3,7 +3,8 @@
 @tailwind utilities;
 
 @layer base {
-  :root {
+  :root,
+  [data-theme="light"] {
     --primary-color: #2563eb;
     --primary-foreground: #ffffff;
     --background: #ffffff;
@@ -12,6 +13,16 @@
     --muted-foreground: #737373;
     --border: #e5e5e5;
     --radius: 0.5rem;
+  }
+
+  [data-theme="dark"] {
+    --background: #0a0a0a;
+    --foreground: #fafafa;
+    --muted: #171717;
+    --muted-foreground: #a3a3a3;
+    --border: #262626;
+    --primary-color: #3b82f6;
+    --primary-foreground: #ffffff;
   }
 }
 
