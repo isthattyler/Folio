@@ -113,4 +113,79 @@ Fill in as many fields as you can from the text. Return ONLY the JSON object, no
   throw new Error("Could not parse AI response as JSON");
 }
 
+export async function optimizeForATS(
+  { apiKey, model }: AIApi,
+  data: {
+    fullName: string;
+    summary: string;
+    experience: Array<{ title: string; company: string; description: string }>;
+    skills: string[];
+    education: Array<{ degree: string; field: string; institution: string }>;
+  },
+  jobDescription?: string
+): Promise<{
+  score: number;
+  keywordsFound: string[];
+  keywordsMissing: string[];
+  keywordDensity: string[];
+  suggestions: string[];
+  formattingTips: string[];
+}> {
+  const jdSection = jobDescription
+    ? `\n\nJob Description to compare against:\n${jobDescription}`
+    : "";
+
+  const prompt = `Analyze this resume for ATS (Applicant Tracking System) compatibility.
+
+Resume:
+- Name: ${data.fullName}
+- Summary: ${data.summary}
+- Experience: ${data.experience.map((e) => `${e.title} at ${e.company}: ${e.description}`).join("\n")}
+- Skills: ${data.skills.join(", ")}
+- Education: ${data.education.map((e) => `${e.degree} in ${e.field} from ${e.institution}`).join("; ")}
+${jdSection}
+
+Return ONLY valid JSON with this structure:
+{
+  "score": <number 0-100>,
+  "keywordsFound": ["keyword1", "keyword2", ...],
+  "keywordsMissing": ["keyword1", "keyword2", ...],
+  "keywordDensity": ["suggestion1", ...],
+  "suggestions": ["specific actionable suggestion 1", ...],
+  "formattingTips": ["tip 1", ...]
+}
+
+Evaluate: keyword relevance, power verbs, quantifiable achievements, section completeness, formatting best practices (no tables, standard fonts, proper headers). ${
+    jobDescription ? "Compare specifically against the provided job description requirements." : "Identify gaps for general resume best practices."
+  }`;
+
+  const result = await callGroq({
+    apiKey,
+    model,
+    systemPrompt: "You are an expert ATS (Applicant Tracking System) optimization consultant. You return only valid JSON with analysis results.",
+    userPrompt: prompt,
+  });
+
+  const jsonMatch = result.match(/\{[\s\S]*\}/);
+  if (jsonMatch) {
+    try {
+      return JSON.parse(jsonMatch[0]);
+    } catch {
+      return fallbackResult();
+    }
+  }
+  return fallbackResult();
+}
+
+function fallbackResult() {
+  return {
+    score: 0,
+    keywordsFound: [],
+    keywordsMissing: [],
+    keywordDensity: [],
+    suggestions: ["Could not parse AI response. Please try again."],
+    formattingTips: ["Use standard section headers", "Avoid tables and columns", "Use a clean font"],
+  };
+}
+
 export { MODELS };
