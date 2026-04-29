@@ -4,17 +4,19 @@ import { ResumePreview } from "@/components/preview/ResumePreview";
 import { useResumeStore } from "@/lib/store/resumeStore";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
+import { ThemeToggle } from "@/components/ui/ThemeToggle";
 
 export default function PreviewPage() {
   const settings = useResumeStore((s) => s.data.settings);
 
   return (
     <div className="min-h-screen bg-[--muted]">
-      <div className="flex items-center justify-between px-6 h-14 border-b border-[--border] bg-white no-print">
+      <div className="flex items-center justify-between px-6 h-14 border-b border-[--border] bg-[--background] no-print">
         <Link href="/" className="font-bold text-lg">
-          Resume<span className="text-[--primary-color]">Forge</span>
+          Fol<span className="text-[--primary-color]">io</span>
         </Link>
         <div className="flex items-center gap-2">
+          <ThemeToggle />
           <span className="text-sm text-[--muted-foreground] capitalize">{settings.template}</span>
           <Link href="/editor">
             <Button size="sm" variant="secondary">
@@ -24,17 +26,13 @@ export default function PreviewPage() {
         </div>
       </div>
       <div className="flex justify-center p-8">
-        <div className="shadow-2xl bg-white" style={{ width: 210 }}>
+        <div className="shadow-2xl bg-white border border-gray-200" style={{ width: 210 }}>
           <div
+            data-theme="light"
+            className="text-[--foreground]"
             style={{
               fontFamily: `var(--font-${settings.font})`,
               "--primary-color": settings.primaryColor,
-              "--primary-foreground": "#ffffff",
-              "--border": "#e5e5e5",
-              "--muted": "#f5f5f5",
-              "--muted-foreground": "#737373",
-              "--foreground": "#0a0a0a",
-              "--background": "#ffffff",
             } as React.CSSProperties}
           >
             <ResumePreview />
