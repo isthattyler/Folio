@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { Input } from "@/components/ui/Input";
 import { Textarea } from "@/components/ui/Textarea";
 import { Label } from "@/components/ui/Label";
@@ -8,12 +9,34 @@ import { Checkbox } from "@/components/ui/Checkbox";
 import { MonthYearPicker } from "@/components/ui/MonthYearPicker";
 import { Card, CardHeader, CardTitle } from "@/components/ui/Card";
 import { useResumeStore } from "@/lib/store/resumeStore";
+import { enhanceBulletPoints } from "@/lib/ai/groq";
+import { Loader2, Sparkles } from "lucide-react";
 
-export function ExperienceForm() {
+interface ExperienceFormProps {
+  aiConfig?: { apiKey: string; model: "smart" | "fast" };
+}
+
+export function ExperienceForm({ aiConfig }: ExperienceFormProps) {
   const items = useResumeStore((s) => s.data.experience);
   const add = useResumeStore((s) => s.addExperience);
   const update = useResumeStore((s) => s.updateExperience);
   const remove = useResumeStore((s) => s.removeExperience);
+  const [enhancingId, setEnhancingId] = useState<string | null>(null);
+
+  const handleEnhance = async (id: string, description: string) => {
+    if (!aiConfig || !description.trim()) return;
+    setEnhancingId(id);
+    try {
+      const enhanced = await enhanceBulletPoints(
+        { apiKey: aiConfig.apiKey, model: aiConfig.model },
+        description
+      );
+      update(id, { description: enhanced });
+    } catch (err) {
+      console.error("Enhance failed:", err);
+    }
+    setEnhancingId(null);
+  };
 
   return (
     <Card>
@@ -57,7 +80,25 @@ export function ExperienceForm() {
               <Label htmlFor={`current-${exp.id}`}>I currently work here</Label>
             </div>
             <div>
-              <Label>Description</Label>
+              <div className="flex items-center justify-between mb-1">
+                <Label>Description</Label>
+                {aiConfig && (
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    onClick={() => handleEnhance(exp.id, exp.description)}
+                    disabled={enhancingId === exp.id || !exp.description.trim()}
+                    className="h-6 px-2 text-[10px]"
+                  >
+                    {enhancingId === exp.id ? (
+                      <Loader2 size={10} className="mr-1 animate-spin" />
+                    ) : (
+                      <Sparkles size={10} className="mr-1" />
+                    )}
+                    Enhance
+                  </Button>
+                )}
+              </div>
               <Textarea
                 value={exp.description}
                 onChange={(e) => update(exp.id, { description: e.target.value })}

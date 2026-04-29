@@ -1,4 +1,4 @@
-import type { ResumeData } from "@/types/resume";
+import type { ResumeData, TemplateId, FontFamily } from "@/types/resume";
 import { defaultResumeData } from "@/types/resume";
 
 export function importJSON(text: string): ResumeData {
@@ -16,31 +16,34 @@ function validateResumeData(obj: unknown): ResumeData {
     throw new Error("Invalid resume data format");
   }
   const data = obj as Record<string, unknown>;
+  const profile = (data.profile ?? {}) as Record<string, unknown>;
+  const settings = (data.settings ?? {}) as Record<string, unknown>;
+  const skills = (data.skills ?? {}) as Record<string, unknown>;
   return {
     profile: {
-      fullName: String(data.profile?.fullName ?? ""),
-      email: String(data.profile?.email ?? ""),
-      phone: String(data.profile?.phone ?? ""),
-      location: String(data.profile?.location ?? ""),
-      website: String(data.profile?.website ?? ""),
-      linkedin: String(data.profile?.linkedin ?? ""),
-      github: String(data.profile?.github ?? ""),
+      fullName: String(profile.fullName ?? ""),
+      email: String(profile.email ?? ""),
+      phone: String(profile.phone ?? ""),
+      location: String(profile.location ?? ""),
+      website: String(profile.website ?? ""),
+      linkedin: String(profile.linkedin ?? ""),
+      github: String(profile.github ?? ""),
     },
     summary: String(data.summary ?? ""),
     experience: Array.isArray(data.experience) ? data.experience.map(normalizeExp) : [],
     education: Array.isArray(data.education) ? data.education.map(normalizeEdu) : [],
     skills: {
-      categories: Array.isArray((data.skills as any)?.categories) ? (data.skills as any).categories : [{ name: "Technical Skills", items: [] }],
+      categories: Array.isArray(skills.categories) ? skills.categories as ResumeData["skills"]["categories"] : [{ name: "Technical Skills", items: [] }],
     },
     projects: Array.isArray(data.projects) ? data.projects.map(normalizeProject) : [],
     certifications: Array.isArray(data.certifications) ? data.certifications.map(normalizeCert) : [],
     settings: {
-      template: (["modern", "classic", "minimal", "creative", "technical"].includes((data.settings as any)?.template))
-        ? (data.settings as any).template
+      template: (["modern", "classic", "minimal", "creative", "technical"] as TemplateId[]).includes(settings.template as TemplateId)
+        ? (settings.template as TemplateId)
         : defaultResumeData.settings.template,
-      primaryColor: String((data.settings as any)?.primaryColor ?? defaultResumeData.settings.primaryColor),
-      font: (["sans", "serif", "mono"].includes((data.settings as any)?.font))
-        ? (data.settings as any).font
+      primaryColor: String(settings.primaryColor ?? defaultResumeData.settings.primaryColor),
+      font: (["sans", "serif", "mono"] as FontFamily[]).includes(settings.font as FontFamily)
+        ? (settings.font as FontFamily)
         : defaultResumeData.settings.font,
     },
   };
