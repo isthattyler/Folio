@@ -8,7 +8,7 @@ ResumeForge is a statically-exported Next.js 14 resume builder with visual edito
 ```bash
 npm run dev      # Start dev server
 npm run build    # Static export to out/
-npm run start    # Serve built output
+npm run start    # Serve static export via npx serve
 npm run lint     # Lint check
 ```
 
