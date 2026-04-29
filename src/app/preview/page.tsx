@@ -1,7 +1,39 @@
+"use client";
+
+import { ResumePreview } from "@/components/preview/ResumePreview";
+import { useResumeStore } from "@/lib/store/resumeStore";
+import Link from "next/link";
+import { Button } from "@/components/ui/Button";
+
 export default function PreviewPage() {
+  const settings = useResumeStore((s) => s.data.settings);
+
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center p-8 bg-muted">
-      <p className="text-muted-foreground">Full preview coming soon...</p>
+    <div className="min-h-screen bg-[--muted]">
+      <div className="flex items-center justify-between px-6 h-14 border-b border-[--border] bg-white no-print">
+        <Link href="/" className="font-bold text-lg">
+          Resume<span className="text-[--primary-color]">Forge</span>
+        </Link>
+        <div className="flex items-center gap-2">
+          <span className="text-sm text-[--muted-foreground] capitalize">{settings.template}</span>
+          <Link href="/editor">
+            <Button size="sm" variant="secondary">Back to Editor</Button>
+          </Link>
+        </div>
+      </div>
+      <div className="flex justify-center p-8">
+        <div
+          style={{
+            width: 210,
+            fontFamily: `var(--font-${settings.font})`,
+            "--primary-color": settings.primaryColor,
+            "--primary-foreground": "#ffffff",
+            "--border": "#e5e5e5",
+          } as React.CSSProperties}
+        >
+          <ResumePreview />
+        </div>
+      </div>
     </div>
   );
 }
