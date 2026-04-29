@@ -1,4 +1,4 @@
-# ResumeForge
+# Folio
 
 A static Next.js web application for building professional resumes with multiple templates, AI-powered content enhancement, and multi-format export.
 
@@ -8,9 +8,10 @@ A static Next.js web application for building professional resumes with multiple
 - **Visual Editor:** Real-time preview with live form updates
 - **Export:** PDF, DOCX, JSON, YAML
 - **Import:** JSON, YAML, PDF text extraction
-- **AI Features:** Bullet point enhancement, summary generation, skill suggestions, resume parsing (OpenAI API required)
+- **AI Features:** Bullet point enhancement, summary generation, skill suggestions, ATS optimization, cover letter generation, job description matching, resume health check (Groq free API)
 - **Style Customization:** Accent color, font family (sans/serif/mono)
-- **Data Persistence:** localStorage (no backend required)
+- **Dark Theme:** Sun/Moon toggle, persisted preference
+- **Data Persistence:** sessionStorage (fresh data each session)
 
 ## Getting Started
 
@@ -25,6 +26,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ```bash
 npm run build
+npm run start
 ```
 
 Outputs to `out/` directory for static hosting (Netlify, Vercel, GitHub Pages).
@@ -40,22 +42,28 @@ Outputs to `out/` directory for static hosting (Netlify, Vercel, GitHub Pages).
 
 ### AI Features
 
-To use AI features, provide your OpenAI API key in the editor panel (stored in sessionStorage only — never persisted to disk):
+To use AI features, provide your free Groq API key ([get one here](https://console.groq.com/keys)) via the sparkles icon in the editor header (stored in React state only — never persisted):
 
-- **Enhance Bullet Points:** Improve job description wording
+- **Enhance Bullet Points:** Improve job description wording per entry
 - **Generate Summary:** Auto-write a professional summary from your experience
 - **Suggest Skills:** Get relevant skills for a job title
-- **Parse Resume:** Extract structured data from raw PDF text
+- **ATS Optimizer:** Analyze keyword gaps and improve resume compatibility
+- **Cover Letter Generator:** Generate tailored cover letters from job descriptions
+- **Job Description Matcher:** Compare your resume against a job description
+- **Resume Health Check:** Get a score and improvement suggestions for your resume
 
 ## Tech Stack
 
-- **Framework:** Next.js 14 (App Router, TypeScript)
+- **Framework:** Next.js 14 (App Router, TypeScript, static export)
 - **Styling:** Tailwind CSS
-- **State:** Zustand + localStorage
+- **State:** Zustand + sessionStorage
 - **PDF Export:** html-to-image + jsPDF
-- **PDF Import:** pdfjs-dist
+- **PDF Import:** pdfjs-dist (dynamic import)
 - **DOCX Export:** docx
-- **AI:** OpenAI API (gpt-4o-mini)
+- **Cover Letter PDF:** jsPDF text rendering
+- **AI:** Groq API (llama-3.3-70b-versatile / llama-3.1-8b-instant)
+- **Icons:** lucide-react
+- **Theme:** CSS custom properties + data-theme attribute
 
 ## License
 
