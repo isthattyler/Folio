@@ -31,7 +31,7 @@ export function EditorShell() {
   const [zoom, setZoom] = useState(1);
   const [showAIModal, setShowAIModal] = useState(false);
   const [showATSOptimizer, setShowATSOptimizer] = useState(false);
-  const [aiConfig, setAIConfig] = useState<{ apiKey: string; model: "mixtral" | "llama" } | null>(null);
+  const [aiConfig, setAIConfig] = useState<{ apiKey: string; model: "smart" | "fast" } | null>(null);
 
   useEffect(() => {
     setMounted(true);

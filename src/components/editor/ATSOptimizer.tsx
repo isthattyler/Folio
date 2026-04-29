@@ -58,13 +58,15 @@ export function ATSOptimizer({ config, onClose }: ATSOptimizerProps) {
         jobDescription || undefined
       );
       setResult(res);
-    } catch {
+    } catch (err) {
+      const message = err instanceof Error ? err.message : "Unknown error";
+      console.error("ATS Optimizer failed:", err);
       setResult({
         score: 0,
         keywordsFound: [],
         keywordsMissing: [],
         keywordDensity: [],
-        suggestions: ["API call failed. Check your Groq API key and try again."],
+        suggestions: [message],
         formattingTips: [],
       });
     }
