@@ -3,6 +3,7 @@
 import { Input } from "@/components/ui/Input";
 import { Label } from "@/components/ui/Label";
 import { Button } from "@/components/ui/Button";
+import { MonthYearPicker } from "@/components/ui/MonthYearPicker";
 import { Card, CardHeader, CardTitle } from "@/components/ui/Card";
 import { useResumeStore } from "@/lib/store/resumeStore";
 
@@ -22,7 +23,7 @@ export function CertificationsForm() {
         {items.map((cert) => (
           <div key={cert.id} className="rounded border border-[--border] p-3 space-y-3">
             <div className="flex justify-between">
-              <span className="text-xs font-medium text-[--muted-foreground]">{cert.name || "New Certification"}</span>
+              <span className="text-xs font-medium text-[--muted-foreground">{cert.name || "New Certification"}</span>
               <Button variant="danger" size="sm" onClick={() => remove(cert.id)}>Remove</Button>
             </div>
             <div className="grid grid-cols-3 gap-3">
@@ -36,7 +37,7 @@ export function CertificationsForm() {
               </div>
               <div>
                 <Label>Date</Label>
-                <Input type="month" value={cert.date} onChange={(e) => update(cert.id, { date: e.target.value })} />
+                <MonthYearPicker value={cert.date} onChange={(v) => update(cert.id, { date: v })} />
               </div>
             </div>
           </div>

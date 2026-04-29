@@ -4,6 +4,7 @@ import { Input } from "@/components/ui/Input";
 import { Label } from "@/components/ui/Label";
 import { Button } from "@/components/ui/Button";
 import { Checkbox } from "@/components/ui/Checkbox";
+import { MonthYearPicker } from "@/components/ui/MonthYearPicker";
 import { Card, CardHeader, CardTitle } from "@/components/ui/Card";
 import { useResumeStore } from "@/lib/store/resumeStore";
 
@@ -45,11 +46,11 @@ export function EducationForm() {
               </div>
               <div>
                 <Label>Start Date</Label>
-                <Input type="month" value={edu.startDate} onChange={(e) => update(edu.id, { startDate: e.target.value })} />
+                <MonthYearPicker value={edu.startDate} onChange={(v) => update(edu.id, { startDate: v })} />
               </div>
               <div>
                 <Label>End Date</Label>
-                <Input type="month" value={edu.endDate} onChange={(e) => update(edu.id, { endDate: e.target.value })} disabled={edu.current} />
+                <MonthYearPicker value={edu.endDate} onChange={(v) => update(edu.id, { endDate: v })} disabled={edu.current} />
               </div>
             </div>
             <div className="flex items-center gap-2">

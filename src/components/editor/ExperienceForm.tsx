@@ -5,6 +5,7 @@ import { Textarea } from "@/components/ui/Textarea";
 import { Label } from "@/components/ui/Label";
 import { Button } from "@/components/ui/Button";
 import { Checkbox } from "@/components/ui/Checkbox";
+import { MonthYearPicker } from "@/components/ui/MonthYearPicker";
 import { Card, CardHeader, CardTitle } from "@/components/ui/Card";
 import { useResumeStore } from "@/lib/store/resumeStore";
 
@@ -40,14 +41,14 @@ export function ExperienceForm() {
                 <Label>Location</Label>
                 <Input value={exp.location} onChange={(e) => update(exp.id, { location: e.target.value })} placeholder="City, State" />
               </div>
-              <div className="grid grid-cols-2 gap-2">
+              <div className="space-y-2">
                 <div>
-                  <Label>Start</Label>
-                  <Input type="month" value={exp.startDate} onChange={(e) => update(exp.id, { startDate: e.target.value })} />
+                  <Label>Start Date</Label>
+                  <MonthYearPicker value={exp.startDate} onChange={(v) => update(exp.id, { startDate: v })} />
                 </div>
                 <div>
-                  <Label>End</Label>
-                  <Input type="month" value={exp.endDate} onChange={(e) => update(exp.id, { endDate: e.target.value })} disabled={exp.current} />
+                  <Label>End Date</Label>
+                  <MonthYearPicker value={exp.endDate} onChange={(v) => update(exp.id, { endDate: v })} disabled={exp.current} />
                 </div>
               </div>
             </div>
