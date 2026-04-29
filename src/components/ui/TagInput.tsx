@@ -57,7 +57,7 @@ export function TagInput({ value, onChange, placeholder = "Type and press Enter"
     <div
       onClick={handleContainerClick}
       className={cn(
-        "flex flex-wrap gap-1.5 rounded-md border border-[--border] bg-white px-2.5 py-1.5",
+        "flex flex-wrap gap-1.5 rounded-md border border-[--border] bg-[--background] px-2.5 py-1.5",
         "min-h-[38px] cursor-text focus-within:ring-2 focus-within:ring-[--primary-color] focus-within:ring-offset-1"
       )}
     >

@@ -69,48 +69,37 @@ export function AccordionTrigger({
   return (
     <button
       onClick={() => toggle(value)}
-      className="flex w-full items-center justify-between px-3 py-2.5 text-sm font-medium bg-white hover:bg-[--muted] transition-colors"
+      className="flex w-full items-center justify-between px-3 py-2.5 text-sm font-medium bg-[--background] hover:bg-[--muted] transition-colors"
     >
       <div className="flex items-center gap-2">
         <span className="text-[--muted-foreground]">{icon}</span>
         <span>{title}</span>
-        {count !== undefined && count > 0 && (
-          <span className="inline-flex items-center justify-center rounded-full bg-[--primary-color]/10 text-[--primary-color] text-[10px] font-semibold px-1.5 min-w-[18px] h-[18px]">
+      </div>
+      <div className="flex items-center gap-2">
+        {count !== undefined && (
+          <span className="text-[10px] text-[--muted-foreground] bg-[--muted] px-1.5 py-0.5 rounded-full">
             {count}
           </span>
         )}
+        <ChevronDown
+          size={14}
+          className={cn(
+            "text-[--muted-foreground] transition-transform",
+            isOpen && "rotate-180"
+          )}
+        />
       </div>
-      <ChevronDown
-        size={14}
-        className={cn(
-          "text-[--muted-foreground] transition-transform duration-200",
-          isOpen && "rotate-180"
-        )}
-      />
     </button>
   );
 }
 
-export function AccordionContent({
-  value,
-  children,
-}: {
-  value: string;
-  children: ReactNode;
-}) {
+export function AccordionContent({ value, children }: { value: string; children: ReactNode }) {
   const { openItems } = useContext(AccordionContext);
   const isOpen = openItems.has(value);
 
   return (
-    <div
-      className={cn(
-        "grid transition-all duration-200 ease-in-out",
-        isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
-      )}
-    >
-      <div className="overflow-hidden">
-        <div className="px-3 py-2 border-t border-[--border] bg-white">{children}</div>
-      </div>
+    <div className={cn(isOpen ? "block" : "hidden")}>
+      <div className="px-3 py-2 border-t border-[--border] bg-[--background]">{children}</div>
     </div>
   );
 }
