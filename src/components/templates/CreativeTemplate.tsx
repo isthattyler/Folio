@@ -16,7 +16,7 @@ export function CreativeTemplate({ data }: { data: ResumeData }) {
       >
         <h1 className="text-[28px] font-bold leading-tight mb-1">{profile.fullName || "Your Name"}</h1>
         <p className="text-[11px] opacity-80 mb-4">
-          {[profile.title, profile.location].filter(Boolean).join(" · ")}
+          {profile.location}
         </p>
 
         <div className="space-y-1 text-[11px] opacity-90 mb-6">
