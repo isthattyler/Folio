@@ -7,7 +7,7 @@ import type { TemplateId } from "@/types/resume";
 interface TemplateMeta {
   id: TemplateId;
   label: string;
-  thumbnail: React.ReactNode;
+  thumbnail: (color: string) => React.ReactNode;
 }
 
 function MiniThumbnail({ render }: { render: (color: string) => React.ReactNode }) {

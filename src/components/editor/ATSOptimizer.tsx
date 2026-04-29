@@ -10,7 +10,7 @@ import { useResumeStore } from "@/lib/store/resumeStore";
 
 interface ATSConfig {
   apiKey: string;
-  model: "mixtral" | "llama";
+  model: "smart" | "fast";
 }
 
 interface ATSResult {
@@ -105,9 +105,9 @@ export function ATSOptimizer({ config, onClose }: ATSOptimizerProps) {
 
   return (
     <div className="fixed inset-0 z-50 flex items-start justify-center pt-12 pb-8 bg-black/40 overflow-y-auto">
-      <div className="bg-white rounded-xl shadow-2xl w-full max-w-lg mx-4 overflow-hidden">
-        {/* Header */}
-        <div className="flex items-center justify-between px-5 py-4 border-b border-[--border] sticky top-0 bg-white z-10">
+      <div className="bg-[--background] rounded-xl shadow-2xl w-full max-w-lg mx-4 overflow-hidden">
+
+        <div className="flex items-center justify-between px-5 py-4 border-b border-[--border] sticky top-0 bg-[--background] z-10">
           <div className="flex items-center gap-2">
             <Target size={18} className="text-[--primary-color]" />
             <h2 className="text-lg font-semibold">ATS Optimizer</h2>

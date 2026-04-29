@@ -25,7 +25,7 @@ export function TechnicalTemplate({ data }: { data: ResumeData }) {
       {/* Summary */}
       {summary && (
         <div className="mb-5">
-          <div className="text-[10px] font-bold uppercase mb-1">// Summary</div>
+          <div className="text-[10px] font-bold uppercase mb-1">{"// "} Summary</div>
           <p className="text-[11px] text-justify">{summary}</p>
         </div>
       )}
@@ -33,7 +33,7 @@ export function TechnicalTemplate({ data }: { data: ResumeData }) {
       {/* Skills */}
       {skills.categories.some((c) => c.items.length > 0) && (
         <div className="mb-5">
-          <div className="text-[10px] font-bold uppercase mb-2">// Skills</div>
+          <div className="text-[10px] font-bold uppercase mb-2">{"// "} Skills</div>
           <div className="grid grid-cols-2 gap-2">
             {skills.categories.filter((c) => c.items.length > 0).map((cat, i) => (
               <div key={i} className="border border-[--border] p-2 rounded">
@@ -56,7 +56,7 @@ export function TechnicalTemplate({ data }: { data: ResumeData }) {
       {/* Experience */}
       {experience.length > 0 && (
         <div className="mb-5">
-          <div className="text-[10px] font-bold uppercase mb-2">// Experience</div>
+          <div className="text-[10px] font-bold uppercase mb-2">{"// "} Experience</div>
           {experience.map((exp) => (
             <div key={exp.id} className="mb-3 pl-3 border-l-2 border-[--border]">
               <div className="flex justify-between items-baseline">
@@ -89,7 +89,7 @@ export function TechnicalTemplate({ data }: { data: ResumeData }) {
       {/* Projects */}
       {projects.length > 0 && (
         <div className="mb-5">
-          <div className="text-[10px] font-bold uppercase mb-2">// Projects</div>
+          <div className="text-[10px] font-bold uppercase mb-2">{"// "} Projects</div>
           {projects.map((proj) => (
             <div key={proj.id} className="mb-3 border border-[--border] p-2 rounded">
               <div className="flex justify-between items-center">
@@ -119,7 +119,7 @@ export function TechnicalTemplate({ data }: { data: ResumeData }) {
       <div className="grid grid-cols-2 gap-4">
         {education.length > 0 && (
           <div>
-            <div className="text-[10px] font-bold uppercase mb-2">// Education</div>
+            <div className="text-[10px] font-bold uppercase mb-2">{"// "} Education</div>
             {education.map((edu) => (
               <div key={edu.id} className="mb-2">
                 <div className="font-bold text-[11px]">{edu.degree}</div>
@@ -137,7 +137,7 @@ export function TechnicalTemplate({ data }: { data: ResumeData }) {
 
         {certifications.length > 0 && (
           <div>
-            <div className="text-[10px] font-bold uppercase mb-2">// Certifications</div>
+            <div className="text-[10px] font-bold uppercase mb-2">{"// "} Certifications</div>
             {certifications.map((cert) => (
               <div key={cert.id} className="mb-1.5 text-[11px]">
                 <div className="font-bold">{cert.name}</div>
