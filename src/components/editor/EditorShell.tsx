@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useEffect, useState, useCallback } from "react";
-import { Sparkles, RotateCcw, User, FileText, Briefcase, GraduationCap, Wrench, Folder, Award, ZoomIn, ZoomOut } from "lucide-react";
+import { Sparkles, RotateCcw, Target, User, FileText, Briefcase, GraduationCap, Wrench, Folder, Award, ZoomIn, ZoomOut } from "lucide-react";
 import { PersonalInfoForm } from "./PersonalInfoForm";
 import { SummaryForm } from "./SummaryForm";
 import { ExperienceForm } from "./ExperienceForm";
@@ -13,12 +13,14 @@ import { TemplateSelector } from "./TemplateSelector";
 import { StyleCustomizer } from "./StyleCustomizer";
 import { ExportActions } from "./ExportActions";
 import { AIModal } from "./AIModal";
+import { ATSOptimizer } from "./ATSOptimizer";
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/Accordion";
 import { Button } from "@/components/ui/Button";
 import { ResumePreview } from "@/components/preview/ResumePreview";
 import { useResumeStore } from "@/lib/store/resumeStore";
 
 const ZOOM_LEVELS = [0.5, 0.75, 1, 1.25, 1.5];
+const A4_WIDTH = 794;
 
 export function EditorShell() {
   const previewRef = useRef<HTMLDivElement>(null);
@@ -28,6 +30,7 @@ export function EditorShell() {
   const [mounted, setMounted] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [showAIModal, setShowAIModal] = useState(false);
+  const [showATSOptimizer, setShowATSOptimizer] = useState(false);
   const [aiConfig, setAIConfig] = useState<{ apiKey: string; model: "mixtral" | "llama" } | null>(null);
 
   useEffect(() => {
@@ -64,9 +67,6 @@ export function EditorShell() {
     { value: "certifications", icon: <Award size={15} />, title: "Certifications", count: data.certifications.length, content: <CertificationsForm /> },
   ];
 
-  const previewScale = zoom;
-  const baseWidth = 210;
-
   return (
     <div className="flex h-screen overflow-hidden">
       {/* Left Sidebar */}
@@ -80,6 +80,15 @@ export function EditorShell() {
             </span>
           </div>
           <div className="flex items-center gap-1">
+            <button
+              onClick={() => setShowATSOptimizer(true)}
+              disabled={!aiConfig}
+              className="inline-flex items-center gap-1 rounded-md px-2 py-1.5 text-xs font-medium text-[--muted-foreground] hover:text-[--foreground] hover:bg-[--muted] disabled:opacity-30 transition-colors"
+              title={!aiConfig ? "Set up AI key first" : "ATS Optimizer"}
+            >
+              <Target size={13} />
+              ATS
+            </button>
             <button
               onClick={() => setShowAIModal(true)}
               className={`inline-flex items-center gap-1 rounded-md px-2 py-1.5 text-xs font-medium transition-colors ${
@@ -103,12 +112,10 @@ export function EditorShell() {
 
         {/* Scrollable content */}
         <div className="flex-1 overflow-y-auto p-4 space-y-4">
-          {/* Pinned top cards */}
           <TemplateSelector />
           <StyleCustomizer />
           <ExportActions previewRef={previewRef as React.RefObject<HTMLDivElement | null>} />
 
-          {/* Accordion sections */}
           <Accordion defaultOpen={["personal"]}>
             {accordionSections.map((sec) => (
               <AccordionItem key={sec.value} value={sec.value}>
@@ -129,7 +136,6 @@ export function EditorShell() {
 
       {/* Preview Pane */}
       <div className="flex-1 bg-[--muted] flex flex-col overflow-hidden">
-        {/* Zoom Toolbar */}
         <div className="flex items-center justify-center gap-3 px-4 py-2 border-b border-[--border] bg-white no-print">
           <button
             onClick={zoomOut}
@@ -162,13 +168,12 @@ export function EditorShell() {
           </button>
         </div>
 
-        {/* Scaled Preview Container */}
         <div className="flex-1 overflow-auto p-8">
           <div
             style={{
-              transform: `scale(${previewScale})`,
+              transform: `scale(${zoom})`,
               transformOrigin: "top center",
-              width: baseWidth,
+              width: A4_WIDTH,
             }}
             className="mx-auto shadow-2xl bg-white"
           >
@@ -191,7 +196,7 @@ export function EditorShell() {
         </div>
       </div>
 
-      {/* AI Modal */}
+      {/* Modals */}
       {showAIModal && (
         <AIModal
           config={aiConfig}
@@ -204,6 +209,13 @@ export function EditorShell() {
             setShowAIModal(false);
           }}
           onClose={() => setShowAIModal(false)}
+        />
+      )}
+
+      {showATSOptimizer && aiConfig && (
+        <ATSOptimizer
+          config={aiConfig}
+          onClose={() => setShowATSOptimizer(false)}
         />
       )}
     </div>

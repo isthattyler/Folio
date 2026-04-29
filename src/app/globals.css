@@ -17,9 +17,9 @@
 
 @layer utilities {
   .page-a4 {
-    width: 210mm;
-    min-height: 297mm;
-    padding: 20mm 25mm;
+    width: 794px;
+    min-height: 1123px;
+    padding: 76px 95px;
   }
 }
 
