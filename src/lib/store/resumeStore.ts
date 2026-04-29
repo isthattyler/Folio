@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import { persist } from "zustand/middleware";
+import { persist, createJSONStorage } from "zustand/middleware";
 import type { ResumeData } from "@/types/resume";
 import { defaultResumeData } from "@/types/resume";
 
@@ -237,6 +237,6 @@ export const useResumeStore = create<ResumeStore>()(
 
       resetData: () => set({ data: { ...defaultResumeData } }),
     }),
-    { name: "resume-forge-data" }
+    { name: "resume-forge-data", storage: createJSONStorage(() => sessionStorage) }
   )
 );
