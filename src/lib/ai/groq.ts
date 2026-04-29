@@ -1,8 +1,8 @@
 const GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions";
 
 const MODELS = {
-  mixtral: "mixtral-8x7b-32768",
-  llama: "llama3-8b-8192",
+  smart: "llama-3.3-70b-versatile",
+  fast: "llama-3.1-8b-instant",
 } as const;
 
 interface CallGroqParams {
@@ -12,30 +12,64 @@ interface CallGroqParams {
   userPrompt: string;
 }
 
-async function callGroq({ apiKey, model = "mixtral", systemPrompt, userPrompt }: CallGroqParams): Promise<string> {
-  const res = await fetch(GROQ_API_URL, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      Authorization: `Bearer ${apiKey}`,
-    },
-    body: JSON.stringify({
-      model: MODELS[model],
-      messages: [
-        { role: "system", content: systemPrompt },
-        { role: "user", content: userPrompt },
-      ],
-      temperature: 0.7,
-    }),
-  });
+async function callGroq({ apiKey, model = "smart", systemPrompt, userPrompt }: CallGroqParams): Promise<string> {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 30000);
 
-  if (!res.ok) {
-    const error = await res.text();
-    throw new Error(`Groq API error: ${error}`);
+  try {
+    const res = await fetch(GROQ_API_URL, {
+      signal: controller.signal,
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${apiKey}`,
+      },
+      body: JSON.stringify({
+        model: MODELS[model],
+        messages: [
+          { role: "system", content: systemPrompt },
+          { role: "user", content: userPrompt },
+        ],
+        temperature: 0.7,
+      }),
+    });
+
+    clearTimeout(timeout);
+
+    if (!res.ok) {
+      let message: string;
+      try {
+        const body = await res.json();
+        message = body.error?.message || body.error || `HTTP ${res.status}`;
+      } catch {
+        message = await res.text().catch(() => `HTTP ${res.status}`);
+      }
+      throw new Error(message);
+    }
+
+    const data = await res.json();
+    return data.choices[0].message.content;
+  } catch (err: unknown) {
+    clearTimeout(timeout);
+    if (err instanceof DOMException && err.name === "AbortError") {
+      throw new Error("Request timed out after 30 seconds");
+    }
+    throw err;
   }
+}
 
-  const data = await res.json();
-  return data.choices[0].message.content;
+export async function testApiKey(apiKey: string): Promise<boolean> {
+  try {
+    await callGroq({
+      apiKey,
+      model: "fast",
+      systemPrompt: "You only respond with the word OK.",
+      userPrompt: "Say OK",
+    });
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 interface AIApi {
@@ -171,21 +205,10 @@ Evaluate: keyword relevance, power verbs, quantifiable achievements, section com
     try {
       return JSON.parse(jsonMatch[0]);
     } catch {
-      return fallbackResult();
+      throw new Error("AI response was not valid JSON. Try a different model.");
     }
   }
-  return fallbackResult();
-}
-
-function fallbackResult() {
-  return {
-    score: 0,
-    keywordsFound: [],
-    keywordsMissing: [],
-    keywordDensity: [],
-    suggestions: ["Could not parse AI response. Please try again."],
-    formattingTips: ["Use standard section headers", "Avoid tables and columns", "Use a clean font"],
-  };
+  throw new Error("AI response did not contain structured data. Try again.");
 }
 
 export { MODELS };
