@@ -23,6 +23,7 @@ import { ThemeToggle } from "@/components/ui/ThemeToggle";
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/Accordion";
 import { ResumePreview } from "@/components/preview/ResumePreview";
 import { useResumeStore } from "@/lib/store/resumeStore";
+import { useGroq } from "@/lib/ai/useGroq";
 
 const ZOOM_LEVELS = [0.5, 0.75, 1, 1.25, 1.5];
 const A4_WIDTH = 794;
@@ -34,10 +35,10 @@ export function EditorShell() {
   const settings = useResumeStore((s) => s.data.settings);
   const data = useResumeStore((s) => s.data);
   const resetData = useResumeStore((s) => s.resetData);
+  const { config, hasKey } = useGroq();
   const [mounted, setMounted] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [activeFeature, setActiveFeature] = useState<AIFeature | null>(null);
-  const [aiConfig, setAIConfig] = useState<{ apiKey: string; model: "smart" | "fast" } | null>(null);
 
   useEffect(() => {
     setMounted(true);
@@ -67,10 +68,10 @@ export function EditorShell() {
 
   const accordionSections = [
     { value: "personal", icon: <User size={15} />, title: "Personal Info", count: undefined, content: <PersonalInfoForm /> },
-    { value: "summary", icon: <FileText size={15} />, title: "Summary", count: undefined, content: <SummaryForm aiConfig={aiConfig ?? undefined} /> },
-    { value: "experience", icon: <Briefcase size={15} />, title: "Experience", count: data.experience.length, content: <ExperienceForm aiConfig={aiConfig ?? undefined} /> },
+    { value: "summary", icon: <FileText size={15} />, title: "Summary", count: undefined, content: <SummaryForm aiConfig={config} /> },
+    { value: "experience", icon: <Briefcase size={15} />, title: "Experience", count: data.experience.length, content: <ExperienceForm aiConfig={config} /> },
     { value: "education", icon: <GraduationCap size={15} />, title: "Education", count: data.education.length, content: <EducationForm /> },
-    { value: "skills", icon: <Wrench size={15} />, title: "Skills", count: data.skills.categories.reduce((s, c) => s + c.items.length, 0), content: <SkillsForm aiConfig={aiConfig ?? undefined} /> },
+    { value: "skills", icon: <Wrench size={15} />, title: "Skills", count: data.skills.categories.reduce((s, c) => s + c.items.length, 0), content: <SkillsForm aiConfig={config} /> },
     { value: "projects", icon: <Folder size={15} />, title: "Projects", count: data.projects.length, content: <ProjectsForm /> },
     { value: "certifications", icon: <Award size={15} />, title: "Certifications", count: data.certifications.length, content: <CertificationsForm /> },
   ];
@@ -88,12 +89,7 @@ export function EditorShell() {
             </span>
           </div>
           <div className="flex items-center gap-1">
-            <AIDropdown
-              aiConfig={aiConfig}
-              onOpenKeyModal={() => setActiveFeature("ai")}
-              onOpenFeature={(f) => setActiveFeature(f)}
-              onRemoveKey={() => setAIConfig(null)}
-            />
+            <AIDropdown onOpenFeature={(f) => setActiveFeature(f)} />
             <ThemeToggle />
             <button
               onClick={handleReset}
@@ -190,34 +186,26 @@ export function EditorShell() {
       {/* AI Modal */}
       {activeFeature === "ai" && (
         <AIModal
-          config={aiConfig}
-          onSave={(config) => {
-            setAIConfig(config);
-            setActiveFeature(null);
-          }}
-          onRemove={() => {
-            setAIConfig(null);
-            setActiveFeature(null);
-          }}
+          config={config}
           onClose={closeFeature}
         />
       )}
 
       {/* Feature Modals */}
-      {activeFeature === "ats" && aiConfig && (
-        <ATSOptimizer config={aiConfig} onClose={closeFeature} />
+      {activeFeature === "ats" && hasKey && (
+        <ATSOptimizer config={config!} onClose={closeFeature} />
       )}
 
-      {activeFeature === "cover-letter" && aiConfig && (
-        <CoverLetterGenerator config={aiConfig} onClose={closeFeature} />
+      {activeFeature === "cover-letter" && hasKey && (
+        <CoverLetterGenerator config={config!} onClose={closeFeature} />
       )}
 
-      {activeFeature === "matcher" && aiConfig && (
-        <JobDescriptionMatcher config={aiConfig} onClose={closeFeature} />
+      {activeFeature === "matcher" && hasKey && (
+        <JobDescriptionMatcher config={config!} onClose={closeFeature} />
       )}
 
-      {activeFeature === "health" && aiConfig && (
-        <ResumeHealthCheck config={aiConfig} onClose={closeFeature} />
+      {activeFeature === "health" && hasKey && (
+        <ResumeHealthCheck config={config!} onClose={closeFeature} />
       )}
     </div>
   );
