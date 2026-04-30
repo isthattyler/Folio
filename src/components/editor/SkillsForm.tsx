@@ -9,9 +9,10 @@ import { TagInput } from "@/components/ui/TagInput";
 import { useResumeStore } from "@/lib/store/resumeStore";
 import { suggestSkills } from "@/lib/ai/groq";
 import { Loader2, Sparkles, Plus, X } from "lucide-react";
+import type { AIApi } from "@/lib/ai/groq";
 
 interface SkillsFormProps {
-  aiConfig?: { apiKey: string; model: "smart" | "fast" };
+  aiConfig?: AIApi | null;
 }
 
 export function SkillsForm({ aiConfig }: SkillsFormProps) {

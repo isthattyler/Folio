@@ -8,9 +8,10 @@ import { Card, CardTitle } from "@/components/ui/Card";
 import { useResumeStore } from "@/lib/store/resumeStore";
 import { generateSummary } from "@/lib/ai/groq";
 import { Loader2, Sparkles } from "lucide-react";
+import type { AIApi } from "@/lib/ai/groq";
 
 interface SummaryFormProps {
-  aiConfig?: { apiKey: string; model: "smart" | "fast" };
+  aiConfig?: AIApi | null;
 }
 
 export function SummaryForm({ aiConfig }: SummaryFormProps) {

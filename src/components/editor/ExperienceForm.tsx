@@ -11,9 +11,10 @@ import { Card, CardHeader, CardTitle } from "@/components/ui/Card";
 import { useResumeStore } from "@/lib/store/resumeStore";
 import { enhanceBulletPoints } from "@/lib/ai/groq";
 import { Loader2, Sparkles } from "lucide-react";
+import type { AIApi } from "@/lib/ai/groq";
 
 interface ExperienceFormProps {
-  aiConfig?: { apiKey: string; model: "smart" | "fast" };
+  aiConfig?: AIApi | null;
 }
 
 export function ExperienceForm({ aiConfig }: ExperienceFormProps) {
