@@ -1,116 +1,186 @@
 # Graph Report - .  (2026-04-30)
 
 ## Corpus Check
-- Corpus is ~16,713 words - fits in a single context window. You may not need a graph.
+- Corpus is ~17,097 words - fits in a single context window. You may not need a graph.
 
 ## Summary
-- 165 nodes · 152 edges · 13 communities detected
-- Extraction: 89% EXTRACTED · 11% INFERRED · 0% AMBIGUOUS · INFERRED: 16 edges (avg confidence: 0.8)
+- 231 nodes · 225 edges · 25 communities detected
+- Extraction: 79% EXTRACTED · 21% INFERRED · 0% AMBIGUOUS · INFERRED: 47 edges (avg confidence: 0.84)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
-- [[_COMMUNITY_AI Features & UI Components|AI Features & UI Components]]
-- [[_COMMUNITY_Groq AI Functions|Groq AI Functions]]
+- [[_COMMUNITY_Core Platform & Tech Stack|Core Platform & Tech Stack]]
+- [[_COMMUNITY_Groq AI Backend Functions|Groq AI Backend Functions]]
+- [[_COMMUNITY_AI Feature UI Components|AI Feature UI Components]]
+- [[_COMMUNITY_Editor & Templates|Editor & Templates]]
 - [[_COMMUNITY_MonthYearPicker Component|MonthYearPicker Component]]
 - [[_COMMUNITY_Data Import & Validation|Data Import & Validation]]
-- [[_COMMUNITY_Editor Shell & Templates|Editor Shell & Templates]]
 - [[_COMMUNITY_Dark Theme System|Dark Theme System]]
 - [[_COMMUNITY_Skills Form Component|Skills Form Component]]
 - [[_COMMUNITY_Data Export Utilities|Data Export Utilities]]
-- [[_COMMUNITY_Cover Letter Generator|Cover Letter Generator]]
 - [[_COMMUNITY_Format Utilities|Format Utilities]]
-- [[_COMMUNITY_ATS Optimizer|ATS Optimizer]]
-- [[_COMMUNITY_Resume Data Model|Resume Data Model]]
-- [[_COMMUNITY_Export Strategy Config|Export Strategy Config]]
+- [[_COMMUNITY_Community 28|Community 28]]
+- [[_COMMUNITY_Community 29|Community 29]]
+- [[_COMMUNITY_Community 30|Community 30]]
+- [[_COMMUNITY_Community 51|Community 51]]
+- [[_COMMUNITY_Community 52|Community 52]]
+- [[_COMMUNITY_Community 53|Community 53]]
+- [[_COMMUNITY_Community 54|Community 54]]
+- [[_COMMUNITY_Community 55|Community 55]]
+- [[_COMMUNITY_Community 56|Community 56]]
+- [[_COMMUNITY_Community 57|Community 57]]
+- [[_COMMUNITY_Community 58|Community 58]]
+- [[_COMMUNITY_Community 59|Community 59]]
+- [[_COMMUNITY_Community 60|Community 60]]
+- [[_COMMUNITY_Community 61|Community 61]]
+- [[_COMMUNITY_Community 62|Community 62]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `Folio` - 20 edges
-2. `callGroq()` - 10 edges
-3. `ResumePreview` - 7 edges
-4. `TemplateSelector` - 5 edges
-5. `AIDropdown` - 5 edges
-6. `jsPDF` - 4 edges
-7. `testApiKey()` - 3 edges
-8. `enhanceBulletPoints()` - 3 edges
-9. `generateSummary()` - 3 edges
-10. `suggestSkills()` - 3 edges
+1. `Folio` - 19 edges
+2. `Folio` - 14 edges
+3. `ResumeData` - 13 edges
+4. `Groq API` - 11 edges
+5. `Groq API` - 11 edges
+6. `callGroq()` - 10 edges
+7. `Accordion` - 7 edges
+8. `ResumePreview` - 6 edges
+9. `TemplateSelector` - 6 edges
+10. `Next.js 14` - 5 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Folio` --references--> `MonthYearPicker`  [INFERRED]
+- `Next.js 14` --conceptually_related_to--> `Next.js 14`  [EXTRACTED]
   README.md → AGENTS.md
-- `Folio` --references--> `Dark Theme System`  [EXTRACTED]
+- `handleSuggest()` --calls--> `suggestSkills()`  [INFERRED]
+  src/components/editor/SkillsForm.tsx → src/lib/ai/groq.ts
+- `Folio` --conceptually_related_to--> `Folio`  [EXTRACTED]
   README.md → AGENTS.md
-- `ResumePreview` --references--> `ModernTemplate`  [INFERRED]
-  AGENTS.md → README.md
-- `ResumePreview` --references--> `ClassicTemplate`  [INFERRED]
-  AGENTS.md → README.md
-- `ResumePreview` --references--> `MinimalTemplate`  [INFERRED]
-  AGENTS.md → README.md
+- `Tailwind CSS` --conceptually_related_to--> `Tailwind CSS`  [EXTRACTED]
+  README.md → AGENTS.md
+- `Zustand` --conceptually_related_to--> `Zustand`  [EXTRACTED]
+  README.md → AGENTS.md
 
 ## Hyperedges (group relationships)
-- **Resume Template System** — readme_modern_template, readme_classic_template, readme_minimal_template, readme_creative_template, readme_technical_template, agents_resume_preview, agents_template_selector [EXTRACTED 1.00]
-- **AI Feature Suite** — readme_at_optimizer, readme_cover_letter_gen, readme_job_matcher, readme_resume_health, readme_groq_api, agents_ai_dropdown, agents_ai_modal [EXTRACTED 1.00]
-- **Document Export System** — agents_export_pdf_strategy, agents_export_docx_strategy, agents_export_json_yaml_strategy, agents_export_cover_letter_strategy, readme_jspdf, readme_html_to_image, readme_docx [EXTRACTED 1.00]
-- **Data Flow Pipeline** — readme_zustand, readme_sessionstorage, agents_resume_data, agents_resume_preview [EXTRACTED 1.00]
-- **Theme System** — agents_theme_provider, agents_theme_toggle, agents_dark_theme_system, agents_preview_theme_isolation [EXTRACTED 1.00]
-- **Editor Layout Architecture** — agents_editor_shell, agents_resume_preview, agents_template_selector, agents_ai_dropdown, agents_ai_modal, agents_theme_toggle [EXTRACTED 1.00]
+- **Resume Templates** — readme_modern_template, readme_classic_template, readme_minimal_template, readme_creative_template, readme_technical_template [EXTRACTED 1.00]
+- **AI Features** — readme_bullet_enhancement, readme_summary_generation, readme_skill_suggestions, readme_ats_optimizer, readme_cover_letter, readme_jd_matcher, readme_health_check [EXTRACTED 1.00]
+- **Export Formats** — readme_pdf_export, readme_docx_export, readme_json_export, readme_yaml_export [EXTRACTED 1.00]
+- **Import Formats** — readme_pdf_import, readme_json_import, readme_yaml_import [EXTRACTED 1.00]
+- **Tech Stack** — readme_nextjs14, readme_tailwind, readme_zustand, readme_groq_api, readme_jspdf, readme_html_to_image, readme_docx, readme_pdfjs_dist, readme_lucide_react [EXTRACTED 1.00]
+- **Groq AI Models** — readme_llama_3_3, readme_llama_3_1 [EXTRACTED 1.00]
+- **Resume Template Components** — agents_modern_template, agents_classic_template, agents_minimal_template, agents_creative_template, agents_technical_template [EXTRACTED 1.00]
+- **AI Feature Components** — agents_ats_optimizer, agents_cover_letter_gen, agents_jd_matcher, agents_health_check [EXTRACTED 1.00]
+- **Editor Form Components** — agents_personal_info, agents_summary_form, agents_experience_form, agents_education_form, agents_skills_form, agents_projects_form, agents_certifications_form [EXTRACTED 1.00]
+- **UI Primitive Components** — agents_accordion, agents_button, agents_card, agents_checkbox, agents_input, agents_label, agents_month_year_picker, agents_select, agents_tag_input, agents_textarea, agents_theme_toggle [EXTRACTED 1.00]
+- **Export/Import Modules** — agents_data_export, agents_data_import, agents_pdf_import [EXTRACTED 1.00]
+- **Core Libraries** — agents_resume_store, agents_groq_wrapper, agents_themeprovider [EXTRACTED 1.00]
 
 ## Communities
 
-### Community 0 - "AI Features & UI Components"
-Cohesion: 0.11
-Nodes (24): AIDropdown, AIModal, Dark Theme System, Cover Letter PDF Export Strategy, DOCX Export Strategy, PDF Export Strategy, MonthYearPicker, ThemeProvider (+16 more)
+### Community 0 - "Core Platform & Tech Stack"
+Cohesion: 0.07
+Nodes (40): App Router, createJSONStorage, data-theme attribute, docx, Folio, html-to-image, jsPDF, localStorage (+32 more)
 
-### Community 1 - "Groq AI Functions"
+### Community 1 - "Groq AI Backend Functions"
+Cohesion: 0.1
+Nodes (16): callGroq(), checkResumeHealth(), enhanceBulletPoints(), generateCoverLetter(), generateSummary(), matchJobDescription(), optimizeForATS(), structureResumeText() (+8 more)
+
+### Community 2 - "AI Feature UI Components"
 Cohesion: 0.13
-Nodes (15): callGroq(), checkResumeHealth(), enhanceBulletPoints(), generateCoverLetter(), generateSummary(), matchJobDescription(), optimizeForATS(), structureResumeText() (+7 more)
+Nodes (20): AIDropdown, AIModal, ATSOptimizer, CoverLetterGenerator, Groq API, ResumeHealthCheck, JobDescriptionMatcher, llama-3.1-8b-instant (+12 more)
 
-### Community 2 - "MonthYearPicker Component"
+### Community 3 - "Editor & Templates"
+Cohesion: 0.17
+Nodes (20): Accordion, CertificationsForm, ClassicTemplate, CreativeTemplate, EditorShell, EducationForm, ExperienceForm, MinimalTemplate (+12 more)
+
+### Community 4 - "MonthYearPicker Component"
 Cohesion: 0.2
 Nodes (2): handleYearKeyDown(), handleYearSubmit()
 
-### Community 3 - "Data Import & Validation"
+### Community 5 - "Data Import & Validation"
 Cohesion: 0.29
 Nodes (5): importJSON(), importYAML(), parseYamlValue(), validateResumeData(), yamlToJson()
 
-### Community 4 - "Editor Shell & Templates"
-Cohesion: 0.33
-Nodes (9): EditorShell, Preview Theme Isolation, ResumePreview, TemplateSelector, ClassicTemplate, CreativeTemplate, MinimalTemplate, ModernTemplate (+1 more)
-
-### Community 6 - "Dark Theme System"
+### Community 7 - "Dark Theme System"
 Cohesion: 0.33
 Nodes (2): useTheme(), ThemeToggle()
 
-### Community 7 - "Skills Form Component"
+### Community 8 - "Skills Form Component"
 Cohesion: 0.4
 Nodes (1): handleSuggest()
 
-### Community 8 - "Data Export Utilities"
+### Community 9 - "Data Export Utilities"
 Cohesion: 0.7
 Nodes (4): downloadBlob(), exportJSON(), exportYAML(), jsonToYaml()
-
-### Community 9 - "Cover Letter Generator"
-Cohesion: 0.5
-Nodes (1): handleGenerate()
 
 ### Community 10 - "Format Utilities"
 Cohesion: 0.67
 Nodes (2): formatDate(), formatDateRange()
 
-### Community 12 - "ATS Optimizer"
-Cohesion: 0.67
-Nodes (1): handleAnalyze()
-
-### Community 47 - "Resume Data Model"
+### Community 28 - "Community 28"
 Cohesion: 1.0
-Nodes (1): ResumeData
+Nodes (2): YAML Export, YAML Import
 
-### Community 48 - "Export Strategy Config"
+### Community 29 - "Community 29"
 Cohesion: 1.0
-Nodes (1): JSON/YAML Export Strategy
+Nodes (2): JSON Export, JSON Import
+
+### Community 30 - "Community 30"
+Cohesion: 1.0
+Nodes (2): CSS Custom Properties, StyleCustomizer
+
+### Community 51 - "Community 51"
+Cohesion: 1.0
+Nodes (1): ExportActions
+
+### Community 52 - "Community 52"
+Cohesion: 1.0
+Nodes (1): dataExport
+
+### Community 53 - "Community 53"
+Cohesion: 1.0
+Nodes (1): dataImport
+
+### Community 54 - "Community 54"
+Cohesion: 1.0
+Nodes (1): groq.ts
+
+### Community 55 - "Community 55"
+Cohesion: 1.0
+Nodes (1): Button
+
+### Community 56 - "Community 56"
+Cohesion: 1.0
+Nodes (1): Card
+
+### Community 57 - "Community 57"
+Cohesion: 1.0
+Nodes (1): Checkbox
+
+### Community 58 - "Community 58"
+Cohesion: 1.0
+Nodes (1): Input
+
+### Community 59 - "Community 59"
+Cohesion: 1.0
+Nodes (1): Label
+
+### Community 60 - "Community 60"
+Cohesion: 1.0
+Nodes (1): Select
+
+### Community 61 - "Community 61"
+Cohesion: 1.0
+Nodes (1): TagInput
+
+### Community 62 - "Community 62"
+Cohesion: 1.0
+Nodes (1): Textarea
+
+## Ambiguous Edges - Review These
+- `PersonalInfoForm` → `MonthYearPicker`  [AMBIGUOUS]
+  AGENTS.md · relation: conceptually_related_to
 
 ## Knowledge Gaps
-- **13 isolated node(s):** `Next.js 14`, `Tailwind CSS`, `sessionStorage`, `pdfjs-dist`, `lucide-react` (+8 more)
+- **45 isolated node(s):** `sessionStorage`, `Modern Template`, `Classic Template`, `Minimal Template`, `Creative Template` (+40 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **Thin community `MonthYearPicker Component`** (11 nodes): `MonthYearPicker.tsx`, `formatDisplay()`, `handleClear()`, `handleClick()`, `handleEscape()`, `handleMonth()`, `handleYearClick()`, `handleYearKeyDown()`, `handleYearNext()`, `handleYearPrev()`, `handleYearSubmit()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
@@ -118,29 +188,53 @@ Nodes (1): JSON/YAML Export Strategy
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 - **Thin community `Skills Form Component`** (5 nodes): `addAll()`, `addSkill()`, `dismissSuggestion()`, `handleSuggest()`, `SkillsForm.tsx`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Cover Letter Generator`** (4 nodes): `handleCopy()`, `handleDownloadPDF()`, `handleGenerate()`, `CoverLetterGenerator.tsx`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 - **Thin community `Format Utilities`** (4 nodes): `cn()`, `formatDate()`, `formatDateRange()`, `utils.ts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `ATS Optimizer`** (3 nodes): `handleAddMissingKeyword()`, `handleAnalyze()`, `ATSOptimizer.tsx`
+- **Thin community `Community 28`** (2 nodes): `YAML Export`, `YAML Import`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Resume Data Model`** (1 nodes): `ResumeData`
+- **Thin community `Community 29`** (2 nodes): `JSON Export`, `JSON Import`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Export Strategy Config`** (1 nodes): `JSON/YAML Export Strategy`
+- **Thin community `Community 30`** (2 nodes): `CSS Custom Properties`, `StyleCustomizer`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 51`** (1 nodes): `ExportActions`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 52`** (1 nodes): `dataExport`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 53`** (1 nodes): `dataImport`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 54`** (1 nodes): `groq.ts`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 55`** (1 nodes): `Button`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 56`** (1 nodes): `Card`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 57`** (1 nodes): `Checkbox`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 58`** (1 nodes): `Input`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 59`** (1 nodes): `Label`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 60`** (1 nodes): `Select`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 61`** (1 nodes): `TagInput`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 62`** (1 nodes): `Textarea`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Folio` connect `AI Features & UI Components` to `Editor Shell & Templates`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
-- **Why does `suggestSkills()` connect `Groq AI Functions` to `Skills Form Component`?**
-  _High betweenness centrality (0.010) - this node is a cross-community bridge._
-- **Are the 6 inferred relationships involving `ResumePreview` (e.g. with `EditorShell` and `ModernTemplate`) actually correct?**
-  _`ResumePreview` has 6 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `Next.js 14`, `Tailwind CSS`, `sessionStorage` to the rest of the system?**
-  _13 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `AI Features & UI Components` be split into smaller, more focused modules?**
-  _Cohesion score 0.11 - nodes in this community are weakly interconnected._
-- **Should `Groq AI Functions` be split into smaller, more focused modules?**
-  _Cohesion score 0.13 - nodes in this community are weakly interconnected._
+- **What is the exact relationship between `PersonalInfoForm` and `MonthYearPicker`?**
+  _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._
+- **Why does `Folio` connect `Core Platform & Tech Stack` to `AI Feature UI Components`, `Editor & Templates`?**
+  _High betweenness centrality (0.055) - this node is a cross-community bridge._
+- **Why does `Groq API` connect `AI Feature UI Components` to `Core Platform & Tech Stack`, `Editor & Templates`?**
+  _High betweenness centrality (0.054) - this node is a cross-community bridge._
+- **Why does `Folio` connect `Core Platform & Tech Stack` to `AI Feature UI Components`?**
+  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+- **Are the 12 inferred relationships involving `ResumeData` (e.g. with `ClassicTemplate` and `MinimalTemplate`) actually correct?**
+  _`ResumeData` has 12 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 3 inferred relationships involving `Groq API` (e.g. with `SummaryForm` and `ExperienceForm`) actually correct?**
+  _`Groq API` has 3 INFERRED edges - model-reasoned connections that need verification._
+- **What connects `sessionStorage`, `Modern Template`, `Classic Template` to the rest of the system?**
+  _45 weakly-connected nodes found - possible documentation gaps or missing edges._

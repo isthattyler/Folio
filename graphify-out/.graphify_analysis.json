@@ -1,0 +1,572 @@
+{
+  "communities": {
+    "0": [
+      "agents_app_router",
+      "agents_create_json_storage",
+      "agents_data_theme",
+      "agents_docx",
+      "agents_folio",
+      "agents_html_to_image",
+      "agents_jspdf",
+      "agents_localstorage",
+      "agents_lucide_react",
+      "agents_navbar",
+      "agents_nextjs14",
+      "agents_pdf_import",
+      "agents_pdfjs_dist",
+      "agents_static_export",
+      "agents_tailwind",
+      "agents_theme_toggle",
+      "agents_themeprovider",
+      "agents_typescript",
+      "agents_zustand",
+      "readme_classic_template",
+      "readme_creative_template",
+      "readme_dark_theme",
+      "readme_docx",
+      "readme_docx_export",
+      "readme_folio",
+      "readme_html_to_image",
+      "readme_jspdf",
+      "readme_lucide_react",
+      "readme_minimal_template",
+      "readme_modern_template",
+      "readme_nextjs14",
+      "readme_pdf_export",
+      "readme_pdf_import",
+      "readme_pdfjs_dist",
+      "readme_sessionstorage",
+      "readme_style_customization",
+      "readme_tailwind",
+      "readme_technical_template",
+      "readme_visual_editor",
+      "readme_zustand"
+    ],
+    "1": [
+      "ai_groq_callgroq",
+      "ai_groq_checkresumehealth",
+      "ai_groq_enhancebulletpoints",
+      "ai_groq_generatecoverletter",
+      "ai_groq_generatesummary",
+      "ai_groq_matchjobdescription",
+      "ai_groq_optimizeforats",
+      "ai_groq_structureresumetext",
+      "ai_groq_suggestskills",
+      "ai_groq_testapikey",
+      "editor_atsoptimizer_handleaddmissingkeyword",
+      "editor_atsoptimizer_handleanalyze",
+      "editor_coverlettergenerator_handlecopy",
+      "editor_coverlettergenerator_handledownloadpdf",
+      "editor_coverlettergenerator_handlegenerate",
+      "editor_experienceform_handleenhance",
+      "editor_jobdescriptionmatcher_handleanalyze",
+      "editor_resumehealthcheck_handleanalyze",
+      "editor_resumehealthcheck_statusicon",
+      "editor_summaryform_handlegenerate",
+      "src_components_editor_atsoptimizer_tsx",
+      "src_components_editor_coverlettergenerator_tsx",
+      "src_components_editor_experienceform_tsx",
+      "src_components_editor_jobdescriptionmatcher_tsx",
+      "src_components_editor_resumehealthcheck_tsx",
+      "src_components_editor_summaryform_tsx",
+      "src_lib_ai_groq_ts"
+    ],
+    "2": [
+      "agents_ai_dropdown",
+      "agents_ai_modal",
+      "agents_ats_optimizer",
+      "agents_cover_letter_gen",
+      "agents_groq_api",
+      "agents_health_check",
+      "agents_jd_matcher",
+      "agents_llama_3_1",
+      "agents_llama_3_3",
+      "agents_summary_form",
+      "readme_ats_optimizer",
+      "readme_bullet_enhancement",
+      "readme_cover_letter",
+      "readme_groq_api",
+      "readme_health_check",
+      "readme_jd_matcher",
+      "readme_llama_3_1",
+      "readme_llama_3_3",
+      "readme_skill_suggestions",
+      "readme_summary_generation"
+    ],
+    "3": [
+      "agents_accordion",
+      "agents_certifications_form",
+      "agents_classic_template",
+      "agents_creative_template",
+      "agents_editor_shell",
+      "agents_education_form",
+      "agents_experience_form",
+      "agents_minimal_template",
+      "agents_modern_template",
+      "agents_month_year_picker",
+      "agents_personal_info",
+      "agents_projects_form",
+      "agents_resume_data",
+      "agents_resume_preview",
+      "agents_resume_store",
+      "agents_sessionstorage",
+      "agents_skills_form",
+      "agents_technical_template",
+      "agents_template_id",
+      "agents_template_selector"
+    ],
+    "4": [
+      "src_components_ui_monthyearpicker_tsx",
+      "ui_monthyearpicker_formatdisplay",
+      "ui_monthyearpicker_handleclear",
+      "ui_monthyearpicker_handleclick",
+      "ui_monthyearpicker_handleescape",
+      "ui_monthyearpicker_handlemonth",
+      "ui_monthyearpicker_handleyearclick",
+      "ui_monthyearpicker_handleyearkeydown",
+      "ui_monthyearpicker_handleyearnext",
+      "ui_monthyearpicker_handleyearprev",
+      "ui_monthyearpicker_handleyearsubmit"
+    ],
+    "5": [
+      "import_dataimport_importjson",
+      "import_dataimport_importyaml",
+      "import_dataimport_normalizecert",
+      "import_dataimport_normalizeedu",
+      "import_dataimport_normalizeexp",
+      "import_dataimport_normalizeproject",
+      "import_dataimport_parseyamlvalue",
+      "import_dataimport_validateresumedata",
+      "import_dataimport_yamltojson",
+      "src_lib_import_dataimport_ts"
+    ],
+    "6": [
+      "editor_aidropdown_handleclickoutside",
+      "editor_aidropdown_handleescape",
+      "editor_aidropdown_handlefeature",
+      "editor_aidropdown_handleremovekey",
+      "editor_aidropdown_handlesavekey",
+      "editor_aidropdown_handletrigger",
+      "src_components_editor_aidropdown_tsx"
+    ],
+    "7": [
+      "src_components_ui_themetoggle_tsx",
+      "src_lib_theme_themeprovider_tsx",
+      "theme_themeprovider_getinitialtheme",
+      "theme_themeprovider_themeprovider",
+      "theme_themeprovider_usetheme",
+      "ui_themetoggle_themetoggle"
+    ],
+    "8": [
+      "editor_skillsform_addall",
+      "editor_skillsform_addskill",
+      "editor_skillsform_dismisssuggestion",
+      "editor_skillsform_handlesuggest",
+      "src_components_editor_skillsform_tsx"
+    ],
+    "9": [
+      "export_dataexport_downloadblob",
+      "export_dataexport_exportjson",
+      "export_dataexport_exportyaml",
+      "export_dataexport_jsontoyaml",
+      "src_lib_export_dataexport_ts"
+    ],
+    "10": [
+      "lib_utils_cn",
+      "lib_utils_formatdate",
+      "lib_utils_formatdaterange",
+      "src_lib_utils_ts"
+    ],
+    "11": [
+      "src_components_ui_accordion_tsx",
+      "ui_accordion_accordion",
+      "ui_accordion_accordionitem"
+    ],
+    "12": [
+      "editor_templateselector_minithumbnail",
+      "editor_templateselector_templateselector",
+      "src_components_editor_templateselector_tsx"
+    ],
+    "13": [
+      "editor_editorshell_closefeature",
+      "editor_editorshell_handlereset",
+      "src_components_editor_editorshell_tsx"
+    ],
+    "14": [
+      "ai_usegroq_notifylisteners",
+      "ai_usegroq_usegroq",
+      "src_lib_ai_usegroq_ts"
+    ],
+    "15": [
+      "app_page_home",
+      "src_app_page_tsx"
+    ],
+    "16": [
+      "preview_page_previewpage",
+      "src_app_preview_page_tsx"
+    ],
+    "17": [
+      "editor_page_editorpage",
+      "src_app_editor_page_tsx"
+    ],
+    "18": [
+      "src_components_ui_taginput_tsx",
+      "ui_taginput_taginput"
+    ],
+    "19": [
+      "layout_navbar_navbar",
+      "src_components_layout_navbar_tsx"
+    ],
+    "20": [
+      "preview_resumepreview_resumepreview",
+      "src_components_preview_resumepreview_tsx"
+    ],
+    "21": [
+      "editor_stylecustomizer_stylecustomizer",
+      "src_components_editor_stylecustomizer_tsx"
+    ],
+    "22": [
+      "editor_aimodal_handletestandsave",
+      "src_components_editor_aimodal_tsx"
+    ],
+    "23": [
+      "editor_certificationsform_certificationsform",
+      "src_components_editor_certificationsform_tsx"
+    ],
+    "24": [
+      "editor_personalinfoform_personalinfoform",
+      "src_components_editor_personalinfoform_tsx"
+    ],
+    "25": [
+      "editor_exportactions_exportactions",
+      "src_components_editor_exportactions_tsx"
+    ],
+    "26": [
+      "import_pdfimport_importpdftext",
+      "src_lib_import_pdfimport_ts"
+    ],
+    "27": [
+      "src_lib_store_resumestore_ts",
+      "store_resumestore_genid"
+    ],
+    "28": [
+      "readme_yaml_export",
+      "readme_yaml_import"
+    ],
+    "29": [
+      "readme_json_export",
+      "readme_json_import"
+    ],
+    "30": [
+      "agents_css_variables",
+      "agents_style_customizer"
+    ],
+    "31": [
+      "next_config_mjs"
+    ],
+    "32": [
+      "next_env_d_ts"
+    ],
+    "33": [
+      "tailwind_config_ts"
+    ],
+    "34": [
+      "postcss_config_js"
+    ],
+    "35": [
+      "src_types_resume_ts"
+    ],
+    "36": [
+      "src_app_layout_tsx"
+    ],
+    "37": [
+      "src_components_ui_card_tsx"
+    ],
+    "38": [
+      "src_components_ui_label_tsx"
+    ],
+    "39": [
+      "src_components_ui_button_tsx"
+    ],
+    "40": [
+      "src_components_ui_checkbox_tsx"
+    ],
+    "41": [
+      "src_components_ui_select_tsx"
+    ],
+    "42": [
+      "src_components_ui_textarea_tsx"
+    ],
+    "43": [
+      "src_components_ui_input_tsx"
+    ],
+    "44": [
+      "src_components_templates_minimaltemplate_tsx"
+    ],
+    "45": [
+      "src_components_templates_moderntemplate_tsx"
+    ],
+    "46": [
+      "src_components_templates_creativetemplate_tsx"
+    ],
+    "47": [
+      "src_components_templates_classictemplate_tsx"
+    ],
+    "48": [
+      "src_components_templates_technicaltemplate_tsx"
+    ],
+    "49": [
+      "src_components_editor_educationform_tsx"
+    ],
+    "50": [
+      "src_components_editor_projectsform_tsx"
+    ],
+    "51": [
+      "agents_export_actions"
+    ],
+    "52": [
+      "agents_data_export"
+    ],
+    "53": [
+      "agents_data_import"
+    ],
+    "54": [
+      "agents_groq_wrapper"
+    ],
+    "55": [
+      "agents_button"
+    ],
+    "56": [
+      "agents_card"
+    ],
+    "57": [
+      "agents_checkbox"
+    ],
+    "58": [
+      "agents_input"
+    ],
+    "59": [
+      "agents_label"
+    ],
+    "60": [
+      "agents_select"
+    ],
+    "61": [
+      "agents_tag_input"
+    ],
+    "62": [
+      "agents_textarea"
+    ]
+  },
+  "cohesion": {
+    "0": 0.07,
+    "1": 0.1,
+    "2": 0.13,
+    "3": 0.17,
+    "4": 0.2,
+    "5": 0.29,
+    "6": 0.29,
+    "7": 0.33,
+    "8": 0.4,
+    "9": 0.7,
+    "10": 0.67,
+    "11": 0.67,
+    "12": 0.67,
+    "13": 0.67,
+    "14": 0.67,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0,
+    "34": 1.0,
+    "35": 1.0,
+    "36": 1.0,
+    "37": 1.0,
+    "38": 1.0,
+    "39": 1.0,
+    "40": 1.0,
+    "41": 1.0,
+    "42": 1.0,
+    "43": 1.0,
+    "44": 1.0,
+    "45": 1.0,
+    "46": 1.0,
+    "47": 1.0,
+    "48": 1.0,
+    "49": 1.0,
+    "50": 1.0,
+    "51": 1.0,
+    "52": 1.0,
+    "53": 1.0,
+    "54": 1.0,
+    "55": 1.0,
+    "56": 1.0,
+    "57": 1.0,
+    "58": 1.0,
+    "59": 1.0,
+    "60": 1.0,
+    "61": 1.0,
+    "62": 1.0
+  },
+  "gods": [
+    {
+      "id": "readme_folio",
+      "label": "Folio",
+      "degree": 19
+    },
+    {
+      "id": "agents_folio",
+      "label": "Folio",
+      "degree": 14
+    },
+    {
+      "id": "agents_resume_data",
+      "label": "ResumeData",
+      "degree": 13
+    },
+    {
+      "id": "readme_groq_api",
+      "label": "Groq API",
+      "degree": 11
+    },
+    {
+      "id": "agents_groq_api",
+      "label": "Groq API",
+      "degree": 11
+    },
+    {
+      "id": "ai_groq_callgroq",
+      "label": "callGroq()",
+      "degree": 10
+    },
+    {
+      "id": "agents_accordion",
+      "label": "Accordion",
+      "degree": 7
+    },
+    {
+      "id": "agents_resume_preview",
+      "label": "ResumePreview",
+      "degree": 6
+    },
+    {
+      "id": "agents_template_selector",
+      "label": "TemplateSelector",
+      "degree": 6
+    },
+    {
+      "id": "agents_nextjs14",
+      "label": "Next.js 14",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Next.js 14",
+      "target": "Next.js 14",
+      "source_files": [
+        "README.md",
+        "AGENTS.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "conceptually_related_to",
+      "why": "connects across different repos/directories; peripheral node `Next.js 14` unexpectedly reaches hub `Next.js 14`"
+    },
+    {
+      "source": "handleSuggest()",
+      "target": "suggestSkills()",
+      "source_files": [
+        "src/components/editor/SkillsForm.tsx",
+        "src/lib/ai/groq.ts"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "Folio",
+      "target": "Folio",
+      "source_files": [
+        "README.md",
+        "AGENTS.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "conceptually_related_to",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "Tailwind CSS",
+      "target": "Tailwind CSS",
+      "source_files": [
+        "README.md",
+        "AGENTS.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "conceptually_related_to",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "Zustand",
+      "target": "Zustand",
+      "source_files": [
+        "README.md",
+        "AGENTS.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "conceptually_related_to",
+      "why": "connects across different repos/directories"
+    }
+  ],
+  "questions": [
+    {
+      "type": "ambiguous_edge",
+      "question": "What is the exact relationship between `PersonalInfoForm` and `MonthYearPicker`?",
+      "why": "Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Folio` connect `Community 0` to `Community 2`, `Community 3`?",
+      "why": "High betweenness centrality (0.055) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Groq API` connect `Community 2` to `Community 0`, `Community 3`?",
+      "why": "High betweenness centrality (0.054) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Folio` connect `Community 0` to `Community 2`?",
+      "why": "High betweenness centrality (0.048) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 12 inferred relationships involving `ResumeData` (e.g. with `ClassicTemplate` and `MinimalTemplate`) actually correct?",
+      "why": "`ResumeData` has 12 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 3 inferred relationships involving `Groq API` (e.g. with `SummaryForm` and `ExperienceForm`) actually correct?",
+      "why": "`Groq API` has 3 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `sessionStorage`, `Modern Template`, `Classic Template` to the rest of the system?",
+      "why": "45 weakly-connected nodes found - possible documentation gaps or missing edges."
+    }
+  ]
+}

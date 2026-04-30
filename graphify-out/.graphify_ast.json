@@ -1,0 +1,3701 @@
+{
+  "nodes": [
+    {
+      "id": "next_config_mjs",
+      "label": "next.config.mjs",
+      "file_type": "code",
+      "source_file": "next.config.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "next_env_d_ts",
+      "label": "next-env.d.ts",
+      "file_type": "code",
+      "source_file": "next-env.d.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "tailwind_config_ts",
+      "label": "tailwind.config.ts",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "postcss_config_js",
+      "label": "postcss.config.js",
+      "file_type": "code",
+      "source_file": "postcss.config.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_types_resume_ts",
+      "label": "resume.ts",
+      "file_type": "code",
+      "source_file": "src/types/resume.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_app_layout_tsx",
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_app_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_page_home",
+      "label": "Home()",
+      "file_type": "code",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L3"
+    },
+    {
+      "id": "src_app_preview_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/preview/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "preview_page_previewpage",
+      "label": "PreviewPage()",
+      "file_type": "code",
+      "source_file": "src/app/preview/page.tsx",
+      "source_location": "L9"
+    },
+    {
+      "id": "src_app_editor_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/editor/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_page_editorpage",
+      "label": "EditorPage()",
+      "file_type": "code",
+      "source_file": "src/app/editor/page.tsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "src_components_ui_card_tsx",
+      "label": "Card.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Card.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_ui_monthyearpicker_tsx",
+      "label": "MonthYearPicker.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "ui_monthyearpicker_handleclick",
+      "label": "handleClick()",
+      "file_type": "code",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L44"
+    },
+    {
+      "id": "ui_monthyearpicker_handleescape",
+      "label": "handleEscape()",
+      "file_type": "code",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L49"
+    },
+    {
+      "id": "ui_monthyearpicker_handleyearprev",
+      "label": "handleYearPrev()",
+      "file_type": "code",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L67"
+    },
+    {
+      "id": "ui_monthyearpicker_handleyearnext",
+      "label": "handleYearNext()",
+      "file_type": "code",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L71"
+    },
+    {
+      "id": "ui_monthyearpicker_handleyearclick",
+      "label": "handleYearClick()",
+      "file_type": "code",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L75"
+    },
+    {
+      "id": "ui_monthyearpicker_handleyearsubmit",
+      "label": "handleYearSubmit()",
+      "file_type": "code",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L80"
+    },
+    {
+      "id": "ui_monthyearpicker_handleyearkeydown",
+      "label": "handleYearKeyDown()",
+      "file_type": "code",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L88"
+    },
+    {
+      "id": "ui_monthyearpicker_handlemonth",
+      "label": "handleMonth()",
+      "file_type": "code",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L93"
+    },
+    {
+      "id": "ui_monthyearpicker_handleclear",
+      "label": "handleClear()",
+      "file_type": "code",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L99"
+    },
+    {
+      "id": "ui_monthyearpicker_formatdisplay",
+      "label": "formatDisplay()",
+      "file_type": "code",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L104"
+    },
+    {
+      "id": "src_components_ui_taginput_tsx",
+      "label": "TagInput.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/TagInput.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "ui_taginput_taginput",
+      "label": "TagInput()",
+      "file_type": "code",
+      "source_file": "src/components/ui/TagInput.tsx",
+      "source_location": "L13"
+    },
+    {
+      "id": "src_components_ui_label_tsx",
+      "label": "Label.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Label.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_ui_accordion_tsx",
+      "label": "Accordion.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Accordion.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "ui_accordion_accordion",
+      "label": "Accordion()",
+      "file_type": "code",
+      "source_file": "src/components/ui/Accordion.tsx",
+      "source_location": "L17"
+    },
+    {
+      "id": "ui_accordion_accordionitem",
+      "label": "AccordionItem()",
+      "file_type": "code",
+      "source_file": "src/components/ui/Accordion.tsx",
+      "source_location": "L45"
+    },
+    {
+      "id": "src_components_ui_themetoggle_tsx",
+      "label": "ThemeToggle.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/ThemeToggle.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "ui_themetoggle_themetoggle",
+      "label": "ThemeToggle()",
+      "file_type": "code",
+      "source_file": "src/components/ui/ThemeToggle.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "src_components_ui_button_tsx",
+      "label": "Button.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Button.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_ui_checkbox_tsx",
+      "label": "Checkbox.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Checkbox.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_ui_select_tsx",
+      "label": "Select.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Select.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_ui_textarea_tsx",
+      "label": "Textarea.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Textarea.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_ui_input_tsx",
+      "label": "Input.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Input.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_layout_navbar_tsx",
+      "label": "Navbar.tsx",
+      "file_type": "code",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "layout_navbar_navbar",
+      "label": "Navbar()",
+      "file_type": "code",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "src_components_templates_minimaltemplate_tsx",
+      "label": "MinimalTemplate.tsx",
+      "file_type": "code",
+      "source_file": "src/components/templates/MinimalTemplate.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_templates_moderntemplate_tsx",
+      "label": "ModernTemplate.tsx",
+      "file_type": "code",
+      "source_file": "src/components/templates/ModernTemplate.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_templates_creativetemplate_tsx",
+      "label": "CreativeTemplate.tsx",
+      "file_type": "code",
+      "source_file": "src/components/templates/CreativeTemplate.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_templates_classictemplate_tsx",
+      "label": "ClassicTemplate.tsx",
+      "file_type": "code",
+      "source_file": "src/components/templates/ClassicTemplate.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_templates_technicaltemplate_tsx",
+      "label": "TechnicalTemplate.tsx",
+      "file_type": "code",
+      "source_file": "src/components/templates/TechnicalTemplate.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_preview_resumepreview_tsx",
+      "label": "ResumePreview.tsx",
+      "file_type": "code",
+      "source_file": "src/components/preview/ResumePreview.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "preview_resumepreview_resumepreview",
+      "label": "ResumePreview()",
+      "file_type": "code",
+      "source_file": "src/components/preview/ResumePreview.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "src_components_editor_stylecustomizer_tsx",
+      "label": "StyleCustomizer.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/StyleCustomizer.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_stylecustomizer_stylecustomizer",
+      "label": "StyleCustomizer()",
+      "file_type": "code",
+      "source_file": "src/components/editor/StyleCustomizer.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "src_components_editor_aimodal_tsx",
+      "label": "AIModal.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/AIModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_aimodal_handletestandsave",
+      "label": "handleTestAndSave()",
+      "file_type": "code",
+      "source_file": "src/components/editor/AIModal.tsx",
+      "source_location": "L22"
+    },
+    {
+      "id": "src_components_editor_educationform_tsx",
+      "label": "EducationForm.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/EducationForm.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_editor_projectsform_tsx",
+      "label": "ProjectsForm.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/ProjectsForm.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_editor_certificationsform_tsx",
+      "label": "CertificationsForm.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/CertificationsForm.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_certificationsform_certificationsform",
+      "label": "CertificationsForm()",
+      "file_type": "code",
+      "source_file": "src/components/editor/CertificationsForm.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "src_components_editor_jobdescriptionmatcher_tsx",
+      "label": "JobDescriptionMatcher.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/JobDescriptionMatcher.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_jobdescriptionmatcher_handleanalyze",
+      "label": "handleAnalyze()",
+      "file_type": "code",
+      "source_file": "src/components/editor/JobDescriptionMatcher.tsx",
+      "source_location": "L36"
+    },
+    {
+      "id": "src_components_editor_skillsform_tsx",
+      "label": "SkillsForm.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_skillsform_handlesuggest",
+      "label": "handleSuggest()",
+      "file_type": "code",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L30"
+    },
+    {
+      "id": "editor_skillsform_addskill",
+      "label": "addSkill()",
+      "file_type": "code",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L42"
+    },
+    {
+      "id": "editor_skillsform_dismisssuggestion",
+      "label": "dismissSuggestion()",
+      "file_type": "code",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L56"
+    },
+    {
+      "id": "editor_skillsform_addall",
+      "label": "addAll()",
+      "file_type": "code",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L60"
+    },
+    {
+      "id": "src_components_editor_personalinfoform_tsx",
+      "label": "PersonalInfoForm.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/PersonalInfoForm.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_personalinfoform_personalinfoform",
+      "label": "PersonalInfoForm()",
+      "file_type": "code",
+      "source_file": "src/components/editor/PersonalInfoForm.tsx",
+      "source_location": "L18"
+    },
+    {
+      "id": "src_components_editor_atsoptimizer_tsx",
+      "label": "ATSOptimizer.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_atsoptimizer_handleanalyze",
+      "label": "handleAnalyze()",
+      "file_type": "code",
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L38"
+    },
+    {
+      "id": "editor_atsoptimizer_handleaddmissingkeyword",
+      "label": "handleAddMissingKeyword()",
+      "file_type": "code",
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L76"
+    },
+    {
+      "id": "src_components_editor_aidropdown_tsx",
+      "label": "AIDropdown.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_aidropdown_handleclickoutside",
+      "label": "handleClickOutside()",
+      "file_type": "code",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "editor_aidropdown_handleescape",
+      "label": "handleEscape()",
+      "file_type": "code",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L31"
+    },
+    {
+      "id": "editor_aidropdown_handletrigger",
+      "label": "handleTrigger()",
+      "file_type": "code",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L44"
+    },
+    {
+      "id": "editor_aidropdown_handlefeature",
+      "label": "handleFeature()",
+      "file_type": "code",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L51"
+    },
+    {
+      "id": "editor_aidropdown_handlesavekey",
+      "label": "handleSaveKey()",
+      "file_type": "code",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L56"
+    },
+    {
+      "id": "editor_aidropdown_handleremovekey",
+      "label": "handleRemoveKey()",
+      "file_type": "code",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L66"
+    },
+    {
+      "id": "src_components_editor_templateselector_tsx",
+      "label": "TemplateSelector.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/TemplateSelector.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_templateselector_minithumbnail",
+      "label": "MiniThumbnail()",
+      "file_type": "code",
+      "source_file": "src/components/editor/TemplateSelector.tsx",
+      "source_location": "L13"
+    },
+    {
+      "id": "editor_templateselector_templateselector",
+      "label": "TemplateSelector()",
+      "file_type": "code",
+      "source_file": "src/components/editor/TemplateSelector.tsx",
+      "source_location": "L93"
+    },
+    {
+      "id": "src_components_editor_experienceform_tsx",
+      "label": "ExperienceForm.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_experienceform_handleenhance",
+      "label": "handleEnhance()",
+      "file_type": "code",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "src_components_editor_exportactions_tsx",
+      "label": "ExportActions.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_exportactions_exportactions",
+      "label": "ExportActions()",
+      "file_type": "code",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L25"
+    },
+    {
+      "id": "src_components_editor_summaryform_tsx",
+      "label": "SummaryForm.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/SummaryForm.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_summaryform_handlegenerate",
+      "label": "handleGenerate()",
+      "file_type": "code",
+      "source_file": "src/components/editor/SummaryForm.tsx",
+      "source_location": "L21"
+    },
+    {
+      "id": "src_components_editor_editorshell_tsx",
+      "label": "EditorShell.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_editorshell_handlereset",
+      "label": "handleReset()",
+      "file_type": "code",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L61"
+    },
+    {
+      "id": "editor_editorshell_closefeature",
+      "label": "closeFeature()",
+      "file_type": "code",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L67"
+    },
+    {
+      "id": "src_components_editor_coverlettergenerator_tsx",
+      "label": "CoverLetterGenerator.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_coverlettergenerator_handlegenerate",
+      "label": "handleGenerate()",
+      "file_type": "code",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L32"
+    },
+    {
+      "id": "editor_coverlettergenerator_handlecopy",
+      "label": "handleCopy()",
+      "file_type": "code",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L64"
+    },
+    {
+      "id": "editor_coverlettergenerator_handledownloadpdf",
+      "label": "handleDownloadPDF()",
+      "file_type": "code",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L70"
+    },
+    {
+      "id": "src_components_editor_resumehealthcheck_tsx",
+      "label": "ResumeHealthCheck.tsx",
+      "file_type": "code",
+      "source_file": "src/components/editor/ResumeHealthCheck.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "editor_resumehealthcheck_handleanalyze",
+      "label": "handleAnalyze()",
+      "file_type": "code",
+      "source_file": "src/components/editor/ResumeHealthCheck.tsx",
+      "source_location": "L34"
+    },
+    {
+      "id": "editor_resumehealthcheck_statusicon",
+      "label": "statusIcon()",
+      "file_type": "code",
+      "source_file": "src/components/editor/ResumeHealthCheck.tsx",
+      "source_location": "L74"
+    },
+    {
+      "id": "src_lib_utils_ts",
+      "label": "utils.ts",
+      "file_type": "code",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_utils_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_utils_formatdate",
+      "label": "formatDate()",
+      "file_type": "code",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "lib_utils_formatdaterange",
+      "label": "formatDateRange()",
+      "file_type": "code",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L15"
+    },
+    {
+      "id": "src_lib_theme_themeprovider_tsx",
+      "label": "ThemeProvider.tsx",
+      "file_type": "code",
+      "source_file": "src/lib/theme/ThemeProvider.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "theme_themeprovider_getinitialtheme",
+      "label": "getInitialTheme()",
+      "file_type": "code",
+      "source_file": "src/lib/theme/ThemeProvider.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "theme_themeprovider_themeprovider",
+      "label": "ThemeProvider()",
+      "file_type": "code",
+      "source_file": "src/lib/theme/ThemeProvider.tsx",
+      "source_location": "L22"
+    },
+    {
+      "id": "theme_themeprovider_usetheme",
+      "label": "useTheme()",
+      "file_type": "code",
+      "source_file": "src/lib/theme/ThemeProvider.tsx",
+      "source_location": "L43"
+    },
+    {
+      "id": "src_lib_ai_usegroq_ts",
+      "label": "useGroq.ts",
+      "file_type": "code",
+      "source_file": "src/lib/ai/useGroq.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "ai_usegroq_notifylisteners",
+      "label": "notifyListeners()",
+      "file_type": "code",
+      "source_file": "src/lib/ai/useGroq.ts",
+      "source_location": "L48"
+    },
+    {
+      "id": "ai_usegroq_usegroq",
+      "label": "useGroq()",
+      "file_type": "code",
+      "source_file": "src/lib/ai/useGroq.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "src_lib_ai_groq_ts",
+      "label": "groq.ts",
+      "file_type": "code",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "ai_groq_callgroq",
+      "label": "callGroq()",
+      "file_type": "code",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L20"
+    },
+    {
+      "id": "ai_groq_testapikey",
+      "label": "testApiKey()",
+      "file_type": "code",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L66"
+    },
+    {
+      "id": "ai_groq_enhancebulletpoints",
+      "label": "enhanceBulletPoints()",
+      "file_type": "code",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L80"
+    },
+    {
+      "id": "ai_groq_generatesummary",
+      "label": "generateSummary()",
+      "file_type": "code",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L90"
+    },
+    {
+      "id": "ai_groq_suggestskills",
+      "label": "suggestSkills()",
+      "file_type": "code",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L106"
+    },
+    {
+      "id": "ai_groq_structureresumetext",
+      "label": "structureResumeText()",
+      "file_type": "code",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L120"
+    },
+    {
+      "id": "ai_groq_optimizeforats",
+      "label": "optimizeForATS()",
+      "file_type": "code",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L150"
+    },
+    {
+      "id": "ai_groq_generatecoverletter",
+      "label": "generateCoverLetter()",
+      "file_type": "code",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L214"
+    },
+    {
+      "id": "ai_groq_matchjobdescription",
+      "label": "matchJobDescription()",
+      "file_type": "code",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L258"
+    },
+    {
+      "id": "ai_groq_checkresumehealth",
+      "label": "checkResumeHealth()",
+      "file_type": "code",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L314"
+    },
+    {
+      "id": "src_lib_export_dataexport_ts",
+      "label": "dataExport.ts",
+      "file_type": "code",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "export_dataexport_exportjson",
+      "label": "exportJSON()",
+      "file_type": "code",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "export_dataexport_exportyaml",
+      "label": "exportYAML()",
+      "file_type": "code",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "export_dataexport_downloadblob",
+      "label": "downloadBlob()",
+      "file_type": "code",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "export_dataexport_jsontoyaml",
+      "label": "jsonToYaml()",
+      "file_type": "code",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L23"
+    },
+    {
+      "id": "src_lib_import_pdfimport_ts",
+      "label": "pdfImport.ts",
+      "file_type": "code",
+      "source_file": "src/lib/import/pdfImport.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "import_pdfimport_importpdftext",
+      "label": "importPDFText()",
+      "file_type": "code",
+      "source_file": "src/lib/import/pdfImport.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "src_lib_import_dataimport_ts",
+      "label": "dataImport.ts",
+      "file_type": "code",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "import_dataimport_importjson",
+      "label": "importJSON()",
+      "file_type": "code",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "import_dataimport_importyaml",
+      "label": "importYAML()",
+      "file_type": "code",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "import_dataimport_validateresumedata",
+      "label": "validateResumeData()",
+      "file_type": "code",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L14"
+    },
+    {
+      "id": "import_dataimport_normalizeexp",
+      "label": "normalizeExp()",
+      "file_type": "code",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "import_dataimport_normalizeedu",
+      "label": "normalizeEdu()",
+      "file_type": "code",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L65"
+    },
+    {
+      "id": "import_dataimport_normalizeproject",
+      "label": "normalizeProject()",
+      "file_type": "code",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L78"
+    },
+    {
+      "id": "import_dataimport_normalizecert",
+      "label": "normalizeCert()",
+      "file_type": "code",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L88"
+    },
+    {
+      "id": "import_dataimport_yamltojson",
+      "label": "yamlToJson()",
+      "file_type": "code",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L97"
+    },
+    {
+      "id": "import_dataimport_parseyamlvalue",
+      "label": "parseYamlValue()",
+      "file_type": "code",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L160"
+    },
+    {
+      "id": "src_lib_store_resumestore_ts",
+      "label": "resumeStore.ts",
+      "file_type": "code",
+      "source_file": "src/lib/store/resumeStore.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "store_resumestore_genid",
+      "label": "genId()",
+      "file_type": "code",
+      "source_file": "src/lib/store/resumeStore.ts",
+      "source_location": "L33"
+    }
+  ],
+  "edges": [
+    {
+      "source": "tailwind_config_ts",
+      "target": "tailwindcss",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tailwind.config.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_layout_tsx",
+      "target": "next",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_layout_tsx",
+      "target": "google",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_layout_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_theme_themeprovider",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_layout_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_app_globals_css",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "link",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_tsx",
+      "target": "app_page_home",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_preview_page_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_preview_resumepreview",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/preview/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_preview_page_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/preview/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_preview_page_tsx",
+      "target": "link",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/preview/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_preview_page_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/preview/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_preview_page_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_themetoggle",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/preview/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_preview_page_tsx",
+      "target": "preview_page_previewpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/preview/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_editor_page_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_editorshell",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/editor/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_editor_page_tsx",
+      "target": "editor_page_editorpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/editor/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_card_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Card.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_card_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Card.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_monthyearpicker_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_monthyearpicker_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_monthyearpicker_tsx",
+      "target": "ui_monthyearpicker_handleclick",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_monthyearpicker_tsx",
+      "target": "ui_monthyearpicker_handleescape",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_monthyearpicker_tsx",
+      "target": "ui_monthyearpicker_handleyearprev",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_monthyearpicker_tsx",
+      "target": "ui_monthyearpicker_handleyearnext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_monthyearpicker_tsx",
+      "target": "ui_monthyearpicker_handleyearclick",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_monthyearpicker_tsx",
+      "target": "ui_monthyearpicker_handleyearsubmit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_monthyearpicker_tsx",
+      "target": "ui_monthyearpicker_handleyearkeydown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_monthyearpicker_tsx",
+      "target": "ui_monthyearpicker_handlemonth",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_monthyearpicker_tsx",
+      "target": "ui_monthyearpicker_handleclear",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_monthyearpicker_tsx",
+      "target": "ui_monthyearpicker_formatdisplay",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_monthyearpicker_handleyearkeydown",
+      "target": "ui_monthyearpicker_handleyearsubmit",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/MonthYearPicker.tsx",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_taginput_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/TagInput.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_taginput_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/TagInput.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_taginput_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/TagInput.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_taginput_tsx",
+      "target": "ui_taginput_taginput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/TagInput.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_label_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Label.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_label_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Label.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_accordion_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Accordion.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_accordion_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Accordion.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_accordion_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Accordion.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_accordion_tsx",
+      "target": "ui_accordion_accordion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Accordion.tsx",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_accordion_tsx",
+      "target": "ui_accordion_accordionitem",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Accordion.tsx",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_themetoggle_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/ThemeToggle.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_themetoggle_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_theme_themeprovider",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/ThemeToggle.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_themetoggle_tsx",
+      "target": "ui_themetoggle_themetoggle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/ThemeToggle.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_button_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Button.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_button_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Button.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_checkbox_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Checkbox.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_select_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Select.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_select_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Select.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_textarea_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Textarea.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_textarea_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Textarea.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_input_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Input.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_ui_input_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Input.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_layout_navbar_tsx",
+      "target": "link",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_layout_navbar_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_layout_navbar_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_themetoggle",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_layout_navbar_tsx",
+      "target": "layout_navbar_navbar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_minimaltemplate_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_types_resume",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/templates/MinimalTemplate.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_minimaltemplate_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/templates/MinimalTemplate.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_moderntemplate_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_types_resume",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/templates/ModernTemplate.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_moderntemplate_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/templates/ModernTemplate.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_creativetemplate_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_types_resume",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/templates/CreativeTemplate.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_creativetemplate_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/templates/CreativeTemplate.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_classictemplate_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_types_resume",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/templates/ClassicTemplate.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_classictemplate_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/templates/ClassicTemplate.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_technicaltemplate_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_types_resume",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/templates/TechnicalTemplate.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_templates_technicaltemplate_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/templates/TechnicalTemplate.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_preview_resumepreview_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/preview/ResumePreview.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_preview_resumepreview_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_templates_moderntemplate",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/preview/ResumePreview.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_preview_resumepreview_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_templates_classictemplate",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/preview/ResumePreview.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_preview_resumepreview_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_templates_minimaltemplate",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/preview/ResumePreview.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_preview_resumepreview_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_templates_creativetemplate",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/preview/ResumePreview.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_preview_resumepreview_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_templates_technicaltemplate",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/preview/ResumePreview.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_preview_resumepreview_tsx",
+      "target": "preview_resumepreview_resumepreview",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/preview/ResumePreview.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_stylecustomizer_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/StyleCustomizer.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_stylecustomizer_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/StyleCustomizer.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_stylecustomizer_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/StyleCustomizer.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_stylecustomizer_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_select",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/StyleCustomizer.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_stylecustomizer_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_card",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/StyleCustomizer.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_stylecustomizer_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_types_resume",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/StyleCustomizer.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_stylecustomizer_tsx",
+      "target": "editor_stylecustomizer_stylecustomizer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/StyleCustomizer.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aimodal_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIModal.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aimodal_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIModal.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aimodal_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIModal.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aimodal_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIModal.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aimodal_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIModal.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aimodal_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_select",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIModal.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aimodal_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_ai_groq",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIModal.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aimodal_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_ai_usegroq",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIModal.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aimodal_tsx",
+      "target": "editor_aimodal_handletestandsave",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIModal.tsx",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_educationform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EducationForm.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_educationform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EducationForm.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_educationform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EducationForm.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_educationform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_checkbox",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EducationForm.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_educationform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_monthyearpicker",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EducationForm.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_educationform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_card",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EducationForm.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_educationform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EducationForm.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_projectsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ProjectsForm.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_projectsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_textarea",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ProjectsForm.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_projectsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ProjectsForm.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_projectsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ProjectsForm.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_projectsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_card",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ProjectsForm.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_projectsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ProjectsForm.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_certificationsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CertificationsForm.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_certificationsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CertificationsForm.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_certificationsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CertificationsForm.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_certificationsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_monthyearpicker",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CertificationsForm.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_certificationsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_card",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CertificationsForm.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_certificationsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CertificationsForm.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_certificationsform_tsx",
+      "target": "editor_certificationsform_certificationsform",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CertificationsForm.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_jobdescriptionmatcher_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/JobDescriptionMatcher.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_jobdescriptionmatcher_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/JobDescriptionMatcher.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_jobdescriptionmatcher_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/JobDescriptionMatcher.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_jobdescriptionmatcher_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_textarea",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/JobDescriptionMatcher.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_jobdescriptionmatcher_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/JobDescriptionMatcher.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_jobdescriptionmatcher_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_ai_groq",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/JobDescriptionMatcher.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_jobdescriptionmatcher_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/JobDescriptionMatcher.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_jobdescriptionmatcher_tsx",
+      "target": "editor_jobdescriptionmatcher_handleanalyze",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/JobDescriptionMatcher.tsx",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_card",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_taginput",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_ai_groq",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "editor_skillsform_handlesuggest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "editor_skillsform_addskill",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "editor_skillsform_dismisssuggestion",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_skillsform_tsx",
+      "target": "editor_skillsform_addall",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_personalinfoform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/PersonalInfoForm.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_personalinfoform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/PersonalInfoForm.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_personalinfoform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_card",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/PersonalInfoForm.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_personalinfoform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/PersonalInfoForm.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_personalinfoform_tsx",
+      "target": "editor_personalinfoform_personalinfoform",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/PersonalInfoForm.tsx",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_atsoptimizer_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_atsoptimizer_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_atsoptimizer_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_atsoptimizer_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_textarea",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_atsoptimizer_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_atsoptimizer_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_ai_groq",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_atsoptimizer_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_atsoptimizer_tsx",
+      "target": "editor_atsoptimizer_handleanalyze",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_atsoptimizer_tsx",
+      "target": "editor_atsoptimizer_handleaddmissingkeyword",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aidropdown_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aidropdown_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aidropdown_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_ai_usegroq",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aidropdown_tsx",
+      "target": "editor_aidropdown_handleclickoutside",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aidropdown_tsx",
+      "target": "editor_aidropdown_handleescape",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aidropdown_tsx",
+      "target": "editor_aidropdown_handletrigger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aidropdown_tsx",
+      "target": "editor_aidropdown_handlefeature",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aidropdown_tsx",
+      "target": "editor_aidropdown_handlesavekey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_aidropdown_tsx",
+      "target": "editor_aidropdown_handleremovekey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/AIDropdown.tsx",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_templateselector_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/TemplateSelector.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_templateselector_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_card",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/TemplateSelector.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_templateselector_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_types_resume",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/TemplateSelector.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_templateselector_tsx",
+      "target": "editor_templateselector_minithumbnail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/TemplateSelector.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_templateselector_tsx",
+      "target": "editor_templateselector_templateselector",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/TemplateSelector.tsx",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_experienceform_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_experienceform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_experienceform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_textarea",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_experienceform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_experienceform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_experienceform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_checkbox",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_experienceform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_monthyearpicker",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_experienceform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_card",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_experienceform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_experienceform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_ai_groq",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_experienceform_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_experienceform_tsx",
+      "target": "editor_experienceform_handleenhance",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_exportactions_tsx",
+      "target": "jspdf",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_exportactions_tsx",
+      "target": "html_to_image",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_exportactions_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_exportactions_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_exportactions_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_card",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_exportactions_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_exportactions_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_select",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_exportactions_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_exportactions_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_export_dataexport",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_exportactions_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_import_dataimport",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_exportactions_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_import_pdfimport",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_exportactions_tsx",
+      "target": "editor_exportactions_exportactions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ExportActions.tsx",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_summaryform_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SummaryForm.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_summaryform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_textarea",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SummaryForm.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_summaryform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SummaryForm.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_summaryform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SummaryForm.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_summaryform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_card",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SummaryForm.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_summaryform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SummaryForm.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_summaryform_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_ai_groq",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SummaryForm.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_summaryform_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SummaryForm.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_summaryform_tsx",
+      "target": "editor_summaryform_handlegenerate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/SummaryForm.tsx",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "link",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_personalinfoform",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_summaryform",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_experienceform",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_educationform",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_skillsform",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_projectsform",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_certificationsform",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_templateselector",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_stylecustomizer",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_exportactions",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_aimodal",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_atsoptimizer",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_coverlettergenerator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_jobdescriptionmatcher",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_resumehealthcheck",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_editor_aidropdown",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_themetoggle",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_accordion",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_preview_resumepreview",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_ai_usegroq",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "editor_editorshell_handlereset",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_editorshell_tsx",
+      "target": "editor_editorshell_closefeature",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/EditorShell.tsx",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_coverlettergenerator_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_coverlettergenerator_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_coverlettergenerator_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_coverlettergenerator_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_textarea",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_coverlettergenerator_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_coverlettergenerator_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_select",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_coverlettergenerator_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_ai_groq",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_coverlettergenerator_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_coverlettergenerator_tsx",
+      "target": "jspdf",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_coverlettergenerator_tsx",
+      "target": "editor_coverlettergenerator_handlegenerate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_coverlettergenerator_tsx",
+      "target": "editor_coverlettergenerator_handlecopy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_coverlettergenerator_tsx",
+      "target": "editor_coverlettergenerator_handledownloadpdf",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_resumehealthcheck_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ResumeHealthCheck.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_resumehealthcheck_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ResumeHealthCheck.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_resumehealthcheck_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ResumeHealthCheck.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_resumehealthcheck_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_components_ui_label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ResumeHealthCheck.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_resumehealthcheck_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_ai_groq",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ResumeHealthCheck.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_resumehealthcheck_tsx",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_store_resumestore",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ResumeHealthCheck.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_resumehealthcheck_tsx",
+      "target": "editor_resumehealthcheck_handleanalyze",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ResumeHealthCheck.tsx",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_editor_resumehealthcheck_tsx",
+      "target": "editor_resumehealthcheck_statusicon",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/editor/ResumeHealthCheck.tsx",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_utils_ts",
+      "target": "lib_utils_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_utils_ts",
+      "target": "lib_utils_formatdate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_utils_ts",
+      "target": "lib_utils_formatdaterange",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_utils_formatdaterange",
+      "target": "lib_utils_formatdate",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_theme_themeprovider_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/theme/ThemeProvider.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_theme_themeprovider_tsx",
+      "target": "theme_themeprovider_getinitialtheme",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/theme/ThemeProvider.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_theme_themeprovider_tsx",
+      "target": "theme_themeprovider_themeprovider",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/theme/ThemeProvider.tsx",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_theme_themeprovider_tsx",
+      "target": "theme_themeprovider_usetheme",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/theme/ThemeProvider.tsx",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_usegroq_ts",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/useGroq.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_usegroq_ts",
+      "target": "users_isthattyler_documents_code_resume_generator_src_lib_ai_groq",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/useGroq.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_usegroq_ts",
+      "target": "ai_usegroq_notifylisteners",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/useGroq.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_usegroq_ts",
+      "target": "ai_usegroq_usegroq",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/useGroq.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_groq_ts",
+      "target": "ai_groq_callgroq",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_groq_ts",
+      "target": "ai_groq_testapikey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_groq_ts",
+      "target": "ai_groq_enhancebulletpoints",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_groq_ts",
+      "target": "ai_groq_generatesummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_groq_ts",
+      "target": "ai_groq_suggestskills",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_groq_ts",
+      "target": "ai_groq_structureresumetext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_groq_ts",
+      "target": "ai_groq_optimizeforats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L150",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_groq_ts",
+      "target": "ai_groq_generatecoverletter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_groq_ts",
+      "target": "ai_groq_matchjobdescription",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L258",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_ai_groq_ts",
+      "target": "ai_groq_checkresumehealth",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L314",
+      "weight": 1.0
+    },
+    {
+      "source": "ai_groq_testapikey",
+      "target": "ai_groq_callgroq",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "ai_groq_enhancebulletpoints",
+      "target": "ai_groq_callgroq",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "ai_groq_generatesummary",
+      "target": "ai_groq_callgroq",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "ai_groq_suggestskills",
+      "target": "ai_groq_callgroq",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "ai_groq_structureresumetext",
+      "target": "ai_groq_callgroq",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "ai_groq_optimizeforats",
+      "target": "ai_groq_callgroq",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L196",
+      "weight": 1.0
+    },
+    {
+      "source": "ai_groq_generatecoverletter",
+      "target": "ai_groq_callgroq",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L250",
+      "weight": 1.0
+    },
+    {
+      "source": "ai_groq_matchjobdescription",
+      "target": "ai_groq_callgroq",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L296",
+      "weight": 1.0
+    },
+    {
+      "source": "ai_groq_checkresumehealth",
+      "target": "ai_groq_callgroq",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/ai/groq.ts",
+      "source_location": "L366",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_export_dataexport_ts",
+      "target": "users_isthattyler_documents_code_resume_generator_src_types_resume",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_export_dataexport_ts",
+      "target": "export_dataexport_exportjson",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_export_dataexport_ts",
+      "target": "export_dataexport_exportyaml",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_export_dataexport_ts",
+      "target": "export_dataexport_downloadblob",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_export_dataexport_ts",
+      "target": "export_dataexport_jsontoyaml",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "export_dataexport_exportjson",
+      "target": "export_dataexport_downloadblob",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "export_dataexport_exportyaml",
+      "target": "export_dataexport_jsontoyaml",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "export_dataexport_exportyaml",
+      "target": "export_dataexport_downloadblob",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/export/dataExport.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_import_pdfimport_ts",
+      "target": "import_pdfimport_importpdftext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/pdfImport.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_import_dataimport_ts",
+      "target": "users_isthattyler_documents_code_resume_generator_src_types_resume",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_import_dataimport_ts",
+      "target": "users_isthattyler_documents_code_resume_generator_src_types_resume",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_import_dataimport_ts",
+      "target": "import_dataimport_importjson",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_import_dataimport_ts",
+      "target": "import_dataimport_importyaml",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_import_dataimport_ts",
+      "target": "import_dataimport_validateresumedata",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_import_dataimport_ts",
+      "target": "import_dataimport_normalizeexp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_import_dataimport_ts",
+      "target": "import_dataimport_normalizeedu",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_import_dataimport_ts",
+      "target": "import_dataimport_normalizeproject",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_import_dataimport_ts",
+      "target": "import_dataimport_normalizecert",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_import_dataimport_ts",
+      "target": "import_dataimport_yamltojson",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_import_dataimport_ts",
+      "target": "import_dataimport_parseyamlvalue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L160",
+      "weight": 1.0
+    },
+    {
+      "source": "import_dataimport_importjson",
+      "target": "import_dataimport_validateresumedata",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "import_dataimport_importyaml",
+      "target": "import_dataimport_yamltojson",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "import_dataimport_importyaml",
+      "target": "import_dataimport_validateresumedata",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "import_dataimport_yamltojson",
+      "target": "import_dataimport_parseyamlvalue",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/import/dataImport.ts",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_store_resumestore_ts",
+      "target": "zustand",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/store/resumeStore.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_store_resumestore_ts",
+      "target": "middleware",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/store/resumeStore.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_store_resumestore_ts",
+      "target": "users_isthattyler_documents_code_resume_generator_src_types_resume",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/store/resumeStore.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_store_resumestore_ts",
+      "target": "users_isthattyler_documents_code_resume_generator_src_types_resume",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/store/resumeStore.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_store_resumestore_ts",
+      "target": "store_resumestore_genid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/store/resumeStore.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_themetoggle_themetoggle",
+      "target": "theme_themeprovider_usetheme",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/ui/ThemeToggle.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "editor_jobdescriptionmatcher_handleanalyze",
+      "target": "ai_groq_matchjobdescription",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/editor/JobDescriptionMatcher.tsx",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "editor_skillsform_handlesuggest",
+      "target": "ai_groq_suggestskills",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/editor/SkillsForm.tsx",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "editor_atsoptimizer_handleanalyze",
+      "target": "ai_groq_optimizeforats",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/editor/ATSOptimizer.tsx",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "editor_experienceform_handleenhance",
+      "target": "ai_groq_enhancebulletpoints",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/editor/ExperienceForm.tsx",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "editor_summaryform_handlegenerate",
+      "target": "ai_groq_generatesummary",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/editor/SummaryForm.tsx",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "editor_coverlettergenerator_handlegenerate",
+      "target": "ai_groq_generatecoverletter",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/editor/CoverLetterGenerator.tsx",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "editor_resumehealthcheck_handleanalyze",
+      "target": "ai_groq_checkresumehealth",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/editor/ResumeHealthCheck.tsx",
+      "source_location": "L38",
+      "weight": 1.0
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}
