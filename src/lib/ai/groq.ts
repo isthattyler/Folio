@@ -12,6 +12,11 @@ interface CallGroqParams {
   userPrompt: string;
 }
 
+export interface AIApi {
+  apiKey: string;
+  model: keyof typeof MODELS;
+}
+
 async function callGroq({ apiKey, model = "smart", systemPrompt, userPrompt }: CallGroqParams): Promise<string> {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 30000);
@@ -70,11 +75,6 @@ export async function testApiKey(apiKey: string): Promise<boolean> {
   } catch {
     return false;
   }
-}
-
-interface AIApi {
-  apiKey: string;
-  model?: keyof typeof MODELS;
 }
 
 export async function enhanceBulletPoints({ apiKey, model }: AIApi, text: string): Promise<string> {
@@ -381,4 +381,4 @@ Be critical but constructive. Focus on: section completeness, action verbs (no "
   throw new Error("AI response did not contain structured data. Try again.");
 }
 
-export { MODELS };
+export { MODELS, callGroq };
