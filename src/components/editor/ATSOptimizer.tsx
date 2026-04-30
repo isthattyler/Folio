@@ -7,6 +7,7 @@ import { Textarea } from "@/components/ui/Textarea";
 import { Label } from "@/components/ui/Label";
 import { optimizeForATS } from "@/lib/ai/groq";
 import { useResumeStore } from "@/lib/store/resumeStore";
+import type { AIApi } from "@/lib/ai/groq";
 
 interface ATSConfig {
   apiKey: string;
@@ -23,7 +24,7 @@ interface ATSResult {
 }
 
 interface ATSOptimizerProps {
-  config: ATSConfig;
+  config: AIApi;
   onClose: () => void;
 }
 

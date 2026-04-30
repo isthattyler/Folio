@@ -9,14 +9,10 @@ import { Select } from "@/components/ui/Select";
 import { generateCoverLetter } from "@/lib/ai/groq";
 import { useResumeStore } from "@/lib/store/resumeStore";
 import { jsPDF } from "jspdf";
-
-interface CoverLetterConfig {
-  apiKey: string;
-  model: "smart" | "fast";
-}
+import type { AIApi } from "@/lib/ai/groq";
 
 interface CoverLetterGeneratorProps {
-  config: CoverLetterConfig;
+  config: AIApi;
   onClose: () => void;
 }
 

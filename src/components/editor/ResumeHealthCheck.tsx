@@ -6,11 +6,7 @@ import { Button } from "@/components/ui/Button";
 import { Label } from "@/components/ui/Label";
 import { checkResumeHealth } from "@/lib/ai/groq";
 import { useResumeStore } from "@/lib/store/resumeStore";
-
-interface HealthConfig {
-  apiKey: string;
-  model: "smart" | "fast";
-}
+import type { AIApi } from "@/lib/ai/groq";
 
 interface HealthResult {
   score: number;
@@ -21,7 +17,7 @@ interface HealthResult {
 }
 
 interface ResumeHealthCheckProps {
-  config: HealthConfig;
+  config: AIApi;
   onClose: () => void;
 }
 

@@ -7,11 +7,7 @@ import { Textarea } from "@/components/ui/Textarea";
 import { Label } from "@/components/ui/Label";
 import { matchJobDescription } from "@/lib/ai/groq";
 import { useResumeStore } from "@/lib/store/resumeStore";
-
-interface MatcherConfig {
-  apiKey: string;
-  model: "smart" | "fast";
-}
+import type { AIApi } from "@/lib/ai/groq";
 
 interface MatchResult {
   matchScore: number;
@@ -22,7 +18,7 @@ interface MatchResult {
 }
 
 interface JobDescriptionMatcherProps {
-  config: MatcherConfig;
+  config: AIApi;
   onClose: () => void;
 }
 
